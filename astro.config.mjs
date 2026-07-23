@@ -1,7 +1,16 @@
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 
+const [githubOwner, githubRepository] = process.env.GITHUB_REPOSITORY?.split('/') ?? [];
+const isGitHubUserSite = githubRepository === `${githubOwner}.github.io`;
+const site = process.env.SITE_URL ?? (githubOwner ? `https://${githubOwner}.github.io` : undefined);
+const base =
+  process.env.BASE_PATH ??
+  (githubRepository && !isGitHubUserSite ? `/${githubRepository}` : undefined);
+
 export default defineConfig({
+  site,
+  base,
   integrations: [
     starlight({
       title: 'Scriptable 中文文档',

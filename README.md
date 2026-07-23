@@ -42,3 +42,11 @@ scripts/                      同步、队列和校验脚本
 3. 同一术语全站保持一致，例如 Widget 译为“组件”、Stack 译为“堆栈”。
 4. iOS 版本、默认值、限制与警告不可省略。
 5. 上游变更后，旧翻译自动标记为 `outdated`，禁止直接发布。
+
+## GitHub Pages 部署
+
+仓库包含 `.github/workflows/deploy-pages.yml`。推送到 `main` 后，GitHub Actions 会自动校验、构建并部署站点，也可以在 Actions 页面手动运行该工作流。
+
+首次部署前，在仓库的 **Settings → Pages → Build and deployment** 中将 **Source** 设为 **GitHub Actions**。项目站点和 `<用户名>.github.io` 用户站点的路径会根据 `GITHUB_REPOSITORY` 自动配置；自定义域名可通过 `SITE_URL` 和 `BASE_PATH` 环境变量覆盖。
+
+> 发布前请先确认官方文档的镜像及翻译再分发授权，并运行 `npm run verify:strict` 确认中文翻译完整且未过期。
