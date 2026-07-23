@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "terms": [
+    { "source": "widget", "target": "组件", "note": "泛指桌面或锁屏组件时使用" },
+    { "source": "ListWidget", "target": "ListWidget 组件", "note": "API 标识符保留英文" },
+    { "source": "stack", "target": "堆栈", "note": "表示 WidgetStack 布局容器" },
+    { "source": "spacer", "target": "间隔", "note": "表示 WidgetSpacer 或 addSpacer()" },
+    { "source": "tint color", "target": "着色颜色", "note": "首次出现可附带英文 Tint" },
+    { "source": "Home Screen", "target": "主屏幕", "note": "不要简写为桌面" },
+    { "source": "Lock Screen", "target": "锁定屏幕", "note": "UI 文案可简称锁屏" },
+    { "source": "accessory widget", "target": "锁屏组件", "note": "保留具体尺寸名称" },
+    { "source": "inline", "target": "单行", "note": "accessoryInline 译为锁屏单行" },
+    { "source": "circular", "target": "圆形", "note": "accessoryCircular 译为锁屏圆形" },
+    { "source": "rectangular", "target": "矩形", "note": "accessoryRectangular 译为锁屏矩形" },
+    { "source": "leading", "target": "起始侧", "note": "避免直接写左侧，兼容 RTL" },
+    { "source": "trailing", "target": "末尾侧", "note": "避免直接写右侧，兼容 RTL" },
+    { "source": "refresh", "target": "刷新", "note": "组件时间线重新请求内容" },
+    { "source": "Keychain", "target": "钥匙串", "note": "API 标识符保留英文" },
+    { "source": "request", "target": "请求", "note": "网络上下文使用" },
+    { "source": "appearance", "target": "外观", "note": "light/dark 译为浅色/深色外观" },
+    { "source": "DrawContext", "target": "绘图上下文", "note": "API 标识符保留英文" },
+    { "source": "SF Symbol", "target": "SF Symbol", "note": "Apple 产品名不翻译" },
+    { "source": "Promise", "target": "Promise", "note": "JavaScript 类型不翻译" }
+  ]
+}
+

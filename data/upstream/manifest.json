@@ -1,0 +1,435 @@
+{
+  "source": "https://docs.scriptable.app/",
+  "sitemap": "https://docs.scriptable.app/sitemap.xml",
+  "latestOfficialUpdate": "2024-11-27",
+  "pageCount": 61,
+  "pages": [
+    {
+      "slug": "alert",
+      "title": "Alert",
+      "url": "https://docs.scriptable.app/alert/",
+      "lastModified": "2024-11-27",
+      "hash": "f43de6c375867cdd839e9cdde63854d3446e52d16863d07599937e6c70bd411c"
+    },
+    {
+      "slug": "args",
+      "title": "args",
+      "url": "https://docs.scriptable.app/args/",
+      "lastModified": "2024-11-27",
+      "hash": "de47b83ba225f2fe4d41f7cf55359954ee908adb867b8f0b3f78b285f07628f9"
+    },
+    {
+      "slug": "calendar",
+      "title": "Calendar",
+      "url": "https://docs.scriptable.app/calendar/",
+      "lastModified": "2024-11-27",
+      "hash": "89a039bdf7174bb9e4e999354af4b435202d4e756b1e3a96c478dac0b4b14d12"
+    },
+    {
+      "slug": "calendarevent",
+      "title": "CalendarEvent",
+      "url": "https://docs.scriptable.app/calendarevent/",
+      "lastModified": "2024-11-27",
+      "hash": "f3d7a4cd789b0e3558f3126935227252690a280159b7eb11dd95553a0db6418c"
+    },
+    {
+      "slug": "callbackurl",
+      "title": "CallbackURL",
+      "url": "https://docs.scriptable.app/callbackurl/",
+      "lastModified": "2024-11-27",
+      "hash": "006f57b3ce1077b1d3da696b80c9dedd63c247476ae762e33c2e3b814bf58fd5"
+    },
+    {
+      "slug": "color",
+      "title": "Color",
+      "url": "https://docs.scriptable.app/color/",
+      "lastModified": "2024-11-27",
+      "hash": "2775d909049dc4105fdaade7acc686adb1b7f1b91cb8bc07c172379e7ddf1ba4"
+    },
+    {
+      "slug": "config",
+      "title": "config",
+      "url": "https://docs.scriptable.app/config/",
+      "lastModified": "2024-11-27",
+      "hash": "91a5bc0228e8159662196f9ec95d9de8e19ed01f5c2b5c0a44639870557ba61f"
+    },
+    {
+      "slug": "console",
+      "title": "console",
+      "url": "https://docs.scriptable.app/console/",
+      "lastModified": "2024-11-27",
+      "hash": "1d893b729dc6996993c03410a70d657ec4ad45183fc2f03ce380ed5e585374bb"
+    },
+    {
+      "slug": "contact",
+      "title": "Contact",
+      "url": "https://docs.scriptable.app/contact/",
+      "lastModified": "2024-11-27",
+      "hash": "287616b5df5d2e80aaa9205db92e7ed08470d0da9a60783c3eccbd5a1bdc4340"
+    },
+    {
+      "slug": "contactscontainer",
+      "title": "ContactsContainer",
+      "url": "https://docs.scriptable.app/contactscontainer/",
+      "lastModified": "2024-11-27",
+      "hash": "af25acb04f4841e779a57cfdefffb25ac5e5b15e64b7f1cee9bae2a5a827714d"
+    },
+    {
+      "slug": "contactsgroup",
+      "title": "ContactsGroup",
+      "url": "https://docs.scriptable.app/contactsgroup/",
+      "lastModified": "2024-11-27",
+      "hash": "6bcf98c15ccab6c7f3fd33c96659a92092e8f7db55d1a101728910cc3d4bf111"
+    },
+    {
+      "slug": "data",
+      "title": "Data",
+      "url": "https://docs.scriptable.app/data/",
+      "lastModified": "2024-11-27",
+      "hash": "46ba3d47e1a37685712b132c0fdfeb9fcebb1126826a76a4835009419c9fb21d"
+    },
+    {
+      "slug": "dateformatter",
+      "title": "DateFormatter",
+      "url": "https://docs.scriptable.app/dateformatter/",
+      "lastModified": "2024-11-27",
+      "hash": "fa061c9ab5c649f9d7b385dad7ae5dcb16622b91b6b7099b100722ed42d1fa71"
+    },
+    {
+      "slug": "datepicker",
+      "title": "DatePicker",
+      "url": "https://docs.scriptable.app/datepicker/",
+      "lastModified": "2024-11-27",
+      "hash": "cbc329465f287428f0caea8e2ae1173b9cd5c36581099788ee29dbe4f7397bf9"
+    },
+    {
+      "slug": "device",
+      "title": "Device",
+      "url": "https://docs.scriptable.app/device/",
+      "lastModified": "2024-11-27",
+      "hash": "56e722fe0277006ce35be5e20de52f8f3709fc4754c267ffb7b48c3f5ed587cf"
+    },
+    {
+      "slug": "dictation",
+      "title": "Dictation",
+      "url": "https://docs.scriptable.app/dictation/",
+      "lastModified": "2024-11-27",
+      "hash": "a955a4f4f7929861e39280391c82c95cb854c9f4e3376ebd82c4351ae35edf66"
+    },
+    {
+      "slug": "documentpicker",
+      "title": "DocumentPicker",
+      "url": "https://docs.scriptable.app/documentpicker/",
+      "lastModified": "2024-11-27",
+      "hash": "1897a6a06cef2c3cc75c92433337b1017dfeb0c7ca0ccac626be900b4a291616"
+    },
+    {
+      "slug": "drawcontext",
+      "title": "DrawContext",
+      "url": "https://docs.scriptable.app/drawcontext/",
+      "lastModified": "2024-11-27",
+      "hash": "011d0e0f3f3de055d6252d5d5bd83833777d89a8095d127716d3a2d2eed70dbb"
+    },
+    {
+      "slug": "filemanager",
+      "title": "FileManager",
+      "url": "https://docs.scriptable.app/filemanager/",
+      "lastModified": "2024-11-27",
+      "hash": "d2941942b9a7312bcd58e2c63469b6c73bb977c63b4271106ef91a92f8a4ce69"
+    },
+    {
+      "slug": "font",
+      "title": "Font",
+      "url": "https://docs.scriptable.app/font/",
+      "lastModified": "2024-11-27",
+      "hash": "e350219eae654760aad2d10c6e7766a34f90d02eff3cf40fe8290dff2da5746c"
+    },
+    {
+      "slug": "image",
+      "title": "Image",
+      "url": "https://docs.scriptable.app/image/",
+      "lastModified": "2024-11-27",
+      "hash": "c90ba24baa39b4677c4c717b4be4a5863066299cafc2495bc4aa8d528af102cb"
+    },
+    {
+      "slug": "importmodule",
+      "title": "importModule",
+      "url": "https://docs.scriptable.app/importmodule/",
+      "lastModified": "2024-11-27",
+      "hash": "c5986c53baffc4bf38c785c697aa7b9b75c9bed5bd3fb5f393aec5330f640140"
+    },
+    {
+      "slug": "keychain",
+      "title": "Keychain",
+      "url": "https://docs.scriptable.app/keychain/",
+      "lastModified": "2024-11-27",
+      "hash": "70b50770fe3d3d1447ea32fafc8f7ab6d68e996954a9b96f19dd2dcb6ced6a52"
+    },
+    {
+      "slug": "lineargradient",
+      "title": "LinearGradient",
+      "url": "https://docs.scriptable.app/lineargradient/",
+      "lastModified": "2024-11-27",
+      "hash": "19ce2616d0f6cf2c08f47c67ecd9cd9685fa2d93b622c9d427657457e0351a23"
+    },
+    {
+      "slug": "listwidget",
+      "title": "ListWidget",
+      "url": "https://docs.scriptable.app/listwidget/",
+      "lastModified": "2024-11-27",
+      "hash": "81835fd484c1ba212e463d5baf9b04a41c81f38d5e7fd1c6c4b3dbf5c57ba1af"
+    },
+    {
+      "slug": "location",
+      "title": "Location",
+      "url": "https://docs.scriptable.app/location/",
+      "lastModified": "2024-11-27",
+      "hash": "06581ab659aaeb573f73f40221080a55fd480ec28071e2f6362868201ad2d49b"
+    },
+    {
+      "slug": "mail",
+      "title": "Mail",
+      "url": "https://docs.scriptable.app/mail/",
+      "lastModified": "2024-11-27",
+      "hash": "c22a2c392401ac01c9d2ec6435ba78f7047375b3003206cf5a680b3f69973b58"
+    },
+    {
+      "slug": "message",
+      "title": "Message",
+      "url": "https://docs.scriptable.app/message/",
+      "lastModified": "2024-11-27",
+      "hash": "d7ae6fe3db8374ca7a261fda43e0253e59abaaab4ca1ac69dd6332b9c006abcb"
+    },
+    {
+      "slug": "module",
+      "title": "module",
+      "url": "https://docs.scriptable.app/module/",
+      "lastModified": "2024-11-27",
+      "hash": "dc8aa075751c111ece0819e18a96962997b4b968d2888aee06643676e0673d53"
+    },
+    {
+      "slug": "notification",
+      "title": "Notification",
+      "url": "https://docs.scriptable.app/notification/",
+      "lastModified": "2024-11-27",
+      "hash": "4b1aa4e92c7f08e34f671e7316b4715a8877f4d514489827a7d52be18562c12d"
+    },
+    {
+      "slug": "overview",
+      "title": "Scriptable Docs",
+      "url": "https://docs.scriptable.app/",
+      "lastModified": "2024-11-27",
+      "hash": "7645689d715dab4bf70a9981f4a6dcb521ed7acc0da4406c9de94133b41e63c9"
+    },
+    {
+      "slug": "pasteboard",
+      "title": "Pasteboard",
+      "url": "https://docs.scriptable.app/pasteboard/",
+      "lastModified": "2024-11-27",
+      "hash": "6296be48dee52304d0c0e2b401841db409021f8bad8613c2ff694a66d66dbdd7"
+    },
+    {
+      "slug": "path",
+      "title": "Path",
+      "url": "https://docs.scriptable.app/path/",
+      "lastModified": "2024-11-27",
+      "hash": "1bf5054afee3db814fdc2fc2c3f650c5c863118fa2af47a29e782ee5874b692c"
+    },
+    {
+      "slug": "photos",
+      "title": "Photos",
+      "url": "https://docs.scriptable.app/photos/",
+      "lastModified": "2024-11-27",
+      "hash": "b9c89d5a260c003d77ce2ba9a3a66ea4b4a4ad8bee12a6f2feef8b3e76b41913"
+    },
+    {
+      "slug": "point",
+      "title": "Point",
+      "url": "https://docs.scriptable.app/point/",
+      "lastModified": "2024-11-27",
+      "hash": "f3c43c712e630c209e9150621310db53454bf28c7b372031a3971b4186f2ecf3"
+    },
+    {
+      "slug": "quicklook",
+      "title": "QuickLook",
+      "url": "https://docs.scriptable.app/quicklook/",
+      "lastModified": "2024-11-27",
+      "hash": "473038fb14ae30f58ebdd9340a1d35d0d5153390aaffaa6f0f0e0137a2052130"
+    },
+    {
+      "slug": "rect",
+      "title": "Rect",
+      "url": "https://docs.scriptable.app/rect/",
+      "lastModified": "2024-11-27",
+      "hash": "85c38f9f57fd0a0b76021c3875a7c321ebbc70c2c2809faaeaf61ceeb8d3ec33"
+    },
+    {
+      "slug": "recurrencerule",
+      "title": "RecurrenceRule",
+      "url": "https://docs.scriptable.app/recurrencerule/",
+      "lastModified": "2024-11-27",
+      "hash": "edb356e82dad949e70665910f1d8bf2f339be483db6c1fd6e24b86f0b8217eda"
+    },
+    {
+      "slug": "relativedatetimeformatter",
+      "title": "RelativeDateTimeFormatter",
+      "url": "https://docs.scriptable.app/relativedatetimeformatter/",
+      "lastModified": "2024-11-27",
+      "hash": "b0c5e1766b799ba73a1f1ec926eb399b19aa22f8359406f01be276ad6e16d255"
+    },
+    {
+      "slug": "reminder",
+      "title": "Reminder",
+      "url": "https://docs.scriptable.app/reminder/",
+      "lastModified": "2024-11-27",
+      "hash": "451a89c4dc9fc77a0181b19650865638da3507b1cb4547a5c97f2aec1f0006dc"
+    },
+    {
+      "slug": "request",
+      "title": "Request",
+      "url": "https://docs.scriptable.app/request/",
+      "lastModified": "2024-11-27",
+      "hash": "3f35a2cb62a7ff8530303f6e174f2028b5d655cedc95d595ba280aa30008f3cd"
+    },
+    {
+      "slug": "safari",
+      "title": "Safari",
+      "url": "https://docs.scriptable.app/safari/",
+      "lastModified": "2024-11-27",
+      "hash": "f45adc6708679b57a64d1c229df9ebade2396cd4c1c67f804693d6dc467325e1"
+    },
+    {
+      "slug": "script",
+      "title": "Script",
+      "url": "https://docs.scriptable.app/script/",
+      "lastModified": "2024-11-27",
+      "hash": "53aa20cd2ff862f284efec56fdedae440808c6f7677e1fb2b59d252ba440af39"
+    },
+    {
+      "slug": "sfsymbol",
+      "title": "SFSymbol",
+      "url": "https://docs.scriptable.app/sfsymbol/",
+      "lastModified": "2024-11-27",
+      "hash": "d11d7286444427b1170feeced1e4a8cbd88fa22dab3b128d3b80eeccf9ad8285"
+    },
+    {
+      "slug": "sharesheet",
+      "title": "ShareSheet",
+      "url": "https://docs.scriptable.app/sharesheet/",
+      "lastModified": "2024-11-27",
+      "hash": "1e14a4da8de7a747189590538fc52f2b2f37230e0295a12dd749bd1cdd52c01c"
+    },
+    {
+      "slug": "size",
+      "title": "Size",
+      "url": "https://docs.scriptable.app/size/",
+      "lastModified": "2024-11-27",
+      "hash": "0b4b64bc5b98c7fbb80386b6dca9ae4de4145e548e04eaa7e7cef36a2bcf1cd4"
+    },
+    {
+      "slug": "speech",
+      "title": "Speech",
+      "url": "https://docs.scriptable.app/speech/",
+      "lastModified": "2024-11-27",
+      "hash": "73631ea0b9b1d9f23621483c77d71b0df8d569999770cbf99172e481ba541456"
+    },
+    {
+      "slug": "textfield",
+      "title": "TextField",
+      "url": "https://docs.scriptable.app/textfield/",
+      "lastModified": "2024-11-27",
+      "hash": "3c37a53a05bab46019f8b11e1c584c087a51039dc64be2c423df256dbea539c6"
+    },
+    {
+      "slug": "timer",
+      "title": "Timer",
+      "url": "https://docs.scriptable.app/timer/",
+      "lastModified": "2024-11-27",
+      "hash": "fdfa19370f32c1dfb9f5c662c1bf7a47892cecc7e7bfed14046cd224554bb895"
+    },
+    {
+      "slug": "uitable",
+      "title": "UITable",
+      "url": "https://docs.scriptable.app/uitable/",
+      "lastModified": "2024-11-27",
+      "hash": "2147eb46bb84798e2d47a008b2e07df8a87181d598eaa30256668bd3d8a9cd55"
+    },
+    {
+      "slug": "uitablecell",
+      "title": "UITableCell",
+      "url": "https://docs.scriptable.app/uitablecell/",
+      "lastModified": "2024-11-27",
+      "hash": "cf71b06c1404d2a4e529fedb2fce510911cf5be3ccc0e6a23cbff491f0154ed9"
+    },
+    {
+      "slug": "uitablerow",
+      "title": "UITableRow",
+      "url": "https://docs.scriptable.app/uitablerow/",
+      "lastModified": "2024-11-27",
+      "hash": "87541698616caac2981e261f1f6fa338eeffc7c7910cba6549c865763b9647e3"
+    },
+    {
+      "slug": "urlscheme",
+      "title": "URLScheme",
+      "url": "https://docs.scriptable.app/urlscheme/",
+      "lastModified": "2024-11-27",
+      "hash": "5faec59602a1ea3187add0e8a7e0ed61b04699c9dbc88ec09cd4f913aa8cecbb"
+    },
+    {
+      "slug": "uuid",
+      "title": "UUID",
+      "url": "https://docs.scriptable.app/uuid/",
+      "lastModified": "2024-11-27",
+      "hash": "afa9aeb0805b1293a3c41ffe6b6a302836561495ac44eeb6e180a4c94ec97d18"
+    },
+    {
+      "slug": "webview",
+      "title": "WebView",
+      "url": "https://docs.scriptable.app/webview/",
+      "lastModified": "2024-11-27",
+      "hash": "d2c7f060de71b5ad38738636b2b217b6ae42c077bd1873c4c6a0c73eba5d6f57"
+    },
+    {
+      "slug": "widgetdate",
+      "title": "WidgetDate",
+      "url": "https://docs.scriptable.app/widgetdate/",
+      "lastModified": "2024-11-27",
+      "hash": "dd368e81da1332cd15a8893c99cb113485a9efd7814b7ab1b91611d45932c172"
+    },
+    {
+      "slug": "widgetimage",
+      "title": "WidgetImage",
+      "url": "https://docs.scriptable.app/widgetimage/",
+      "lastModified": "2024-11-27",
+      "hash": "d8e9b1f26609fcb91146d50be02a3be1e62f64bd45f05ef846298e0921781492"
+    },
+    {
+      "slug": "widgetspacer",
+      "title": "WidgetSpacer",
+      "url": "https://docs.scriptable.app/widgetspacer/",
+      "lastModified": "2024-11-27",
+      "hash": "d005c3bcca880c20f3008f970314e59f25258b401920ff617aa71783f0d2b460"
+    },
+    {
+      "slug": "widgetstack",
+      "title": "WidgetStack",
+      "url": "https://docs.scriptable.app/widgetstack/",
+      "lastModified": "2024-11-27",
+      "hash": "860e99f83408e15aa110cd9cf90c9a532ddd285fb28a65c0d17c1b283978c0ef"
+    },
+    {
+      "slug": "widgettext",
+      "title": "WidgetText",
+      "url": "https://docs.scriptable.app/widgettext/",
+      "lastModified": "2024-11-27",
+      "hash": "d431315bc6a30a6f7cebb5ee528a0571f892d0bc208b78b1d1ec1f2cd0918596"
+    },
+    {
+      "slug": "xmlparser",
+      "title": "XMLParser",
+      "url": "https://docs.scriptable.app/xmlparser/",
+      "lastModified": "2024-11-27",
+      "hash": "daca221f37232534a56479948dce9150073daacee349bc3797dab02a5c0721cb"
+    }
+  ]
+}
