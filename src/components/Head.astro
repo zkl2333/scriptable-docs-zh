@@ -1,0 +1,44 @@
+---
+import Default from '@astrojs/starlight/components/Head.astro';
+---
+
+<Default />
+
+<script is:inline>
+  const decorateApiMembers = () => {
+    const isChinese = document.documentElement.lang.toLowerCase().startsWith('zh');
+    const labels = isChinese
+      ? { static: '静态', instance: '实例' }
+      : { static: 'Static', instance: 'Instance' };
+
+    const decorate = (element, compact = false) => {
+      const textNode = element.firstChild;
+      if (!textNode || textNode.nodeType !== Node.TEXT_NODE) return;
+
+      const match = textNode.textContent?.match(/^([+-])\s*(.+)$/);
+      if (!match) return;
+
+      const kind = match[1] === '+' ? 'static' : 'instance';
+      textNode.textContent = match[2];
+
+      const badge = document.createElement('span');
+      badge.className = `api-member-kind${compact ? ' api-member-kind--compact' : ''}`;
+      badge.dataset.kind = kind;
+      badge.textContent = labels[kind];
+      badge.title = isChinese
+        ? `${labels[kind]}成员（官方记号：${match[1]}）`
+        : `${labels[kind]} member (official prefix: ${match[1]})`;
+      element.prepend(badge);
+    };
+
+    document.querySelectorAll('.sl-markdown-content h2').forEach((heading) => decorate(heading));
+    document.querySelectorAll('a[href^="#"] > span').forEach((label) => decorate(label, true));
+  };
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', decorateApiMembers, { once: true });
+  } else {
+    decorateApiMembers();
+  }
+  document.addEventListener('astro:page-load', decorateApiMembers);
+</script>

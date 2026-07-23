@@ -30,6 +30,9 @@ export default defineConfig({
       lastUpdated: true,
       tableOfContents: { minHeadingLevel: 2, maxHeadingLevel: 2 },
       customCss: ['./src/styles/custom.css'],
+      components: {
+        Head: './src/components/Head.astro',
+      },
       sidebar: [
         {
           label: '项目指南',
