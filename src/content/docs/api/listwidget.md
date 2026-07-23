@@ -9,4 +9,4 @@ translationStatus: pending
 
 # ListWidget
 
-> 中文翻译正在进行中。本页尚未完成翻译和人工审校；请先阅读[英文原文快照](/en/api/listwidget/)。
+> 中文翻译正在进行中。本页尚未完成翻译和人工审校；请先阅读[英文原文快照](../../en/api/listwidget/)。
