@@ -77,18 +77,118 @@ summary:focus-visible {
   letter-spacing: -0.025em;
 }
 
+/* 页面主标题 */
+.sl-markdown-content > h1:first-child {
+  font-size: clamp(2rem, 4vw, 2.6rem);
+  letter-spacing: -0.035em;
+}
+
+/* 成员小节之间用 hairline 分隔，长 API 页更易扫读 */
+.sl-markdown-content h2 {
+  margin-top: 2.8rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--sl-color-gray-5);
+}
+
 .sl-markdown-content h2,
 .sl-markdown-content h3 {
   scroll-margin-top: 5rem;
 }
 
-.sl-markdown-content pre {
-  border: 1px solid var(--sl-color-gray-5);
-  border-radius: 0.6rem;
+/* 正文链接 */
+.sl-markdown-content a {
+  text-decoration-color: color-mix(in srgb, var(--sl-color-accent) 42%, transparent);
+  text-underline-offset: 0.18em;
+  transition: text-decoration-color 160ms ease;
 }
 
+.sl-markdown-content a:hover {
+  text-decoration-color: currentColor;
+}
+
+/* 行内代码 */
 .sl-markdown-content :not(pre) > code {
+  padding: 0.08em 0.34em;
   border: 1px solid var(--sl-color-gray-5);
+  border-radius: 0.32rem;
+  background: color-mix(in srgb, var(--sl-color-gray-6) 72%, transparent);
+  font-size: 0.88em;
+}
+
+/* 代码块（Expressive Code 外框） */
+.expressive-code .frame {
+  border: 1px solid var(--sl-color-gray-5);
+  border-radius: 0.6rem;
+  box-shadow: 0 0.6rem 1.8rem color-mix(in srgb, var(--sl-color-gray-4) 20%, transparent);
+}
+
+.expressive-code .frame pre {
+  border: none;
+}
+
+/* 表格 */
+.sl-markdown-content table {
+  border: 1px solid var(--sl-color-gray-5);
+  border-radius: 0.6rem;
+  overflow: hidden;
+}
+
+.sl-markdown-content th {
+  background: var(--sl-color-gray-6);
+}
+
+/* ── 左侧边栏 ─────────────────────────────────── */
+
+.sidebar-content a {
+  border-radius: 0.4rem;
+  transition:
+    color 150ms ease,
+    background-color 150ms ease;
+}
+
+.sidebar-content a:hover {
+  color: var(--sl-color-accent);
+}
+
+.sidebar-content a[aria-current='page'] {
+  background: var(--sl-color-accent-low);
+  color: var(--sl-color-accent-high);
+  font-weight: 650;
+}
+
+.sidebar-content summary .group-label {
+  letter-spacing: 0.02em;
+}
+
+/* ── 右侧目录 ─────────────────────────────────── */
+
+.right-sidebar-panel starlight-toc a {
+  color: var(--sl-color-gray-3);
+  transition: color 150ms ease;
+}
+
+.right-sidebar-panel starlight-toc a:hover {
+  color: var(--sl-color-accent);
+}
+
+.right-sidebar-panel starlight-toc a[aria-current] {
+  color: var(--sl-color-accent);
+  font-weight: 620;
+}
+
+/* ── 上一页 / 下一页 ──────────────────────────── */
+
+.pagination-links a {
+  border: 1px solid var(--sl-color-gray-5);
+  border-radius: 0.6rem;
+  transition:
+    border-color 180ms ease,
+    transform 180ms ease;
+}
+
+.pagination-links a:hover {
+  border-color: var(--sl-color-accent);
+  transform: translateY(-1px);
 }
 
 .api-member-kind {
