@@ -17,7 +17,7 @@
 3. 先忠实翻译官方正文，不增加官方没有承诺的行为。
 4. 可以补充帮助中文读者理解的内容，但必须放在 `::: tip 译者说明` 容器中。
 5. 避免“赋能”“轻松实现”“强大”等宣传式措辞。
-6. frontmatter 增加 `translationStatus: reviewed` 前必须经过人工审校；AI 初稿使用 `translationStatus: draft`。
+6. AI 初稿使用 `translationStatus: draft`。维护者可按需改为 `reviewed`，用于记录额外核对状态。
 
 输出完整 Markdown 文件，不要附加解释。
 
