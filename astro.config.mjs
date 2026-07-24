@@ -1,5 +1,7 @@
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
+import tailwindcss from '@tailwindcss/vite';
+import { buildApiSidebar } from './scripts/lib/api-sidebar.mjs';
 
 const [githubOwner, githubRepository] = process.env.GITHUB_REPOSITORY?.split('/') ?? [];
 const isGitHubUserSite = githubRepository === `${githubOwner}.github.io`;
@@ -11,6 +13,11 @@ const base =
 export default defineConfig({
   site,
   base,
+  // 悬停/触摸时预取站内链接，加快文档页间跳转
+  prefetch: { prefetchAll: true },
+  vite: {
+    plugins: [tailwindcss()],
+  },
   integrations: [
     starlight({
       title: 'Scriptable 中文文档',
@@ -46,7 +53,7 @@ export default defineConfig({
         {
           label: 'API 参考',
           translations: { 'en-US': 'API reference' },
-          items: [{ autogenerate: { directory: 'api' } }],
+          items: buildApiSidebar(),
         },
       ],
     }),

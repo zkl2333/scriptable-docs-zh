@@ -1,0 +1,260 @@
+---
+import '../styles/landing.css';
+import { Code } from 'astro:components';
+
+const base = import.meta.env.BASE_URL;
+const href = (path = '') => `${base}${path}`;
+
+const quickApis = [
+  ['ListWidget', '主屏幕小组件', 'api/listwidget/'],
+  ['Alert', '弹窗与操作菜单', 'api/alert/'],
+  ['FileManager', '文件与 iCloud', 'api/filemanager/'],
+  ['Notification', '定时通知', 'api/notification/'],
+  ['UITable', '脚本内表格界面', 'api/uitable/'],
+  ['Calendar', '日历与日程', 'api/calendar/'],
+  ['Photos', '相册读取与保存', 'api/photos/'],
+  ['WebView', '网页加载与交互', 'api/webview/'],
+  ['DrawContext', '画布绘制图片', 'api/drawcontext/'],
+  ['Keychain', '钥匙串存储', 'api/keychain/'],
+  ['SFSymbol', '系统图标', 'api/sfsymbol/'],
+  ['Speech', '语音合成', 'api/speech/'],
+];
+
+const features = [
+  {
+    title: '可追踪上游',
+    body: '从官方 sitemap 同步，每个页面记录更新时间与 SHA-256，变化会进入翻译队列。',
+    warn: true,
+  },
+  {
+    title: '术语统一',
+    body: 'Widget、Stack、Tint、Accessory 等概念拥有固定译法，避免同一 API 多种叫法。',
+  },
+  {
+    title: '签名可验证',
+    body: '中文页面的代码块必须与官方快照逐项一致，发布前自动阻止过期翻译。',
+  },
+];
+
+const guides = [
+  ['同步与翻译流程', '快照如何生成、翻译如何排队与验证', 'guide/workflow/'],
+  ['翻译与 AI 优化规范', '哪些内容可以重写，哪些必须保持原样', 'guide/translation-policy/'],
+  ['内容与版权边界', '本仓库与官方文档的关系说明', 'guide/legal/'],
+];
+
+const sample = `const widget = new ListWidget()
+widget.backgroundColor = new Color("#2762d9")
+
+const stack = widget.addStack()
+stack.addText("你好，主屏幕")
+
+Script.setWidget(widget)`;
+---
+
+<html lang="zh-CN" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Scriptable 中文文档</title>
+    <meta name="description" content="Scriptable 官方 API 的可验证快照、统一术语与中文解释。" />
+    <link rel="icon" href={href('mark-light.svg')} type="image/svg+xml" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f7f9fc" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#101821" />
+    <script is:inline>
+      document.documentElement.dataset.theme =
+        localStorage.getItem('landing-theme') ??
+        (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    </script>
+  </head>
+  <body class="bp-grid text-ink antialiased">
+    <!-- 顶部导航 -->
+    <header class="sticky top-0 z-50 border-b border-line bg-bg/85 backdrop-blur-xl">
+      <div class="mx-auto flex h-16 max-w-6xl items-center justify-between px-5">
+        <a href={href()} class="flex items-center gap-2.5 no-underline">
+          <img src={href('mark-light.svg')} alt="" class="h-6 w-6 dark:hidden" />
+          <img src={href('mark-dark.svg')} alt="" class="hidden h-6 w-6 dark:block" />
+          <span class="font-display text-lg font-bold tracking-tight text-ink">Scriptable 中文文档</span>
+        </a>
+        <nav class="flex items-center gap-5 text-sm">
+          <a href={href('api/')} class="hidden text-mute transition-colors hover:text-ink sm:inline">API 参考</a>
+          <a href={href('guide/workflow/')} class="hidden text-mute transition-colors hover:text-ink sm:inline">项目指南</a>
+          <a href={href('en/')} class="hidden text-mute transition-colors hover:text-ink sm:inline">English</a>
+          <button
+            id="theme-toggle"
+            type="button"
+            class="cursor-pointer rounded-full border border-line px-3 py-1 font-code text-xs text-mute transition-colors hover:border-accent hover:text-accent"
+            aria-label="切换明暗主题"
+          >
+            深色
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero-halo px-5 pb-16 pt-24 text-center md:pt-28">
+        <p class="hero-enter hero-enter-1 mx-auto mb-6 inline-block rounded-full border border-line bg-raise px-3.5 py-1.5 font-code text-xs text-accent">
+          61 个 API 页面 · 与官方快照同步校验
+        </p>
+        <h1 class="hero-enter hero-enter-2 font-display text-4xl font-bold tracking-tighter text-accent sm:text-5xl md:text-7xl">
+          Scriptable <span class="whitespace-nowrap">中文文档</span>
+        </h1>
+        <p class="hero-enter hero-enter-2 mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-mute">
+          把 iOS 自动化说清楚。代码和签名保持原样，复杂概念用中文重新组织。
+        </p>
+        <div class="hero-enter hero-enter-3 mt-9 flex flex-wrap items-center justify-center gap-4">
+          <a
+            href={href('api/')}
+            class="rounded-lg bg-accent px-6 py-3 font-semibold text-on-accent no-underline shadow-lg transition-transform hover:-translate-y-0.5 active:translate-y-0"
+          >
+            浏览 API 参考 →
+          </a>
+          <a
+            href={href('guide/workflow/')}
+            class="rounded-lg border border-line bg-raise px-6 py-3 font-semibold text-ink no-underline transition-colors hover:border-accent hover:text-accent"
+          >
+            了解翻译流程
+          </a>
+        </div>
+      </section>
+
+      <!-- 组件树 -->
+      <section class="px-5 pb-20">
+        <div class="relative mx-auto grid max-w-4xl grid-cols-1 items-center gap-3 rounded-2xl border border-line bg-raise p-6 pt-7 shadow-xl md:grid-cols-[1.15fr_auto_1fr_auto_0.8fr]">
+          <span class="absolute -top-3 left-5 bg-bg px-2 font-code text-[0.65rem] tracking-widest text-accent">
+            WIDGET TREE / 组件树
+          </span>
+          <div class="rounded-lg border border-line border-l-4 border-l-accent bg-bg px-4 py-3 transition-colors hover:border-accent">
+            <small class="mb-1 block font-code text-[0.58rem] tracking-widest text-faint">ROOT</small>
+            <code class="block truncate font-code text-sm font-semibold text-ink">new ListWidget()</code>
+          </div>
+          <span class="text-center font-code font-bold text-accent max-md:rotate-90" aria-hidden="true">→</span>
+          <div class="rounded-lg border border-line border-l-4 border-l-accent bg-bg px-4 py-3 transition-colors hover:border-accent">
+            <small class="mb-1 block font-code text-[0.58rem] tracking-widest text-faint">LAYOUT</small>
+            <code class="block truncate font-code text-sm font-semibold text-ink">widget.addStack()</code>
+          </div>
+          <span class="text-center font-code font-bold text-accent max-md:rotate-90" aria-hidden="true">→</span>
+          <div class="rounded-lg border border-line border-l-4 border-l-accent bg-bg px-4 py-3 transition-colors hover:border-accent">
+            <small class="mb-1 block font-code text-[0.58rem] tracking-widest text-faint">CONTENT</small>
+            <code class="block truncate font-code text-sm font-semibold text-ink">stack.addText()</code>
+          </div>
+        </div>
+      </section>
+
+      <!-- 数据条 -->
+      <section class="reveal border-y border-line px-5 py-8">
+        <dl class="mx-auto flex max-w-4xl justify-center gap-10 md:gap-20">
+          <div class="flex flex-col-reverse items-center gap-1">
+            <dt class="text-xs tracking-wide text-faint">API 页面覆盖</dt>
+            <dd class="font-code text-3xl font-bold text-accent md:text-4xl">61</dd>
+          </div>
+          <div class="flex flex-col-reverse items-center gap-1">
+            <dt class="text-xs tracking-wide text-faint">固定术语词条</dt>
+            <dd class="font-code text-3xl font-bold text-accent md:text-4xl">20</dd>
+          </div>
+          <div class="flex flex-col-reverse items-center gap-1">
+            <dt class="text-xs tracking-wide text-faint">代码块与上游一致</dt>
+            <dd class="font-code text-3xl font-bold text-accent md:text-4xl">100%</dd>
+          </div>
+        </dl>
+      </section>
+
+      <!-- 快速上手 -->
+      <section class="mx-auto grid max-w-6xl items-center gap-10 px-5 py-24 md:grid-cols-[1fr_1.2fr] md:gap-14">
+        <div class="reveal">
+          <h2 class="font-display text-3xl font-bold tracking-tight text-ink md:text-4xl">几行代码，一个小组件</h2>
+          <p class="mt-4 leading-relaxed text-mute">
+            Scriptable 用 JavaScript 描述界面：创建组件、叠加布局、填充内容，再交给系统渲染。上面的组件树，就是这段代码的结构。
+          </p>
+          <a href={href('api/listwidget/')} class="mt-6 inline-block font-semibold text-accent no-underline hover:underline hover:underline-offset-4">
+            查看 ListWidget 全部成员 →
+          </a>
+        </div>
+        <div class="reveal overflow-hidden rounded-xl border border-line bg-raise shadow-lg">
+          <div class="flex items-center justify-between border-b border-line px-4 py-2.5">
+            <span class="font-code text-xs text-faint">widget.js</span>
+            <span class="font-code text-xs text-faint">JavaScript</span>
+          </div>
+          <Code code={sample} lang="js" themes={{ light: 'github-light', dark: 'github-dark' }} class="!bg-transparent p-4 text-sm" />
+        </div>
+      </section>
+
+      <!-- 常用 API -->
+      <section class="mx-auto max-w-6xl px-5 pb-24">
+        <div class="reveal mb-8">
+          <h2 class="font-display text-3xl font-bold tracking-tight text-ink md:text-4xl">从常用 API 开始</h2>
+          <p class="mt-3 text-mute">已覆盖 61 个官方页面，以下是写得最多的几类场景。</p>
+        </div>
+        <div class="grid grid-cols-2 gap-3 md:grid-cols-4">
+          {quickApis.map(([name, desc, path]) => (
+            <a
+              href={href(path)}
+              class="reveal group rounded-lg border border-line bg-raise p-4 no-underline transition-all hover:-translate-y-0.5 hover:border-accent"
+            >
+              <code class="block font-code text-sm font-semibold text-ink transition-colors group-hover:text-accent">{name}</code>
+              <span class="mt-1 block text-xs text-faint">{desc}</span>
+            </a>
+          ))}
+        </div>
+        <a href={href('api/')} class="reveal mt-6 inline-block font-semibold text-accent no-underline hover:underline hover:underline-offset-4">
+          查看全部 61 个页面 →
+        </a>
+      </section>
+
+      <!-- 项目能力 -->
+      <section class="mx-auto max-w-6xl px-5 pb-24">
+        <div class="grid gap-4 md:grid-cols-3">
+          {features.map((f) => (
+            <article
+              class:list={[
+                'reveal rounded-xl border border-line bg-raise p-6 transition-all hover:-translate-y-0.5 hover:shadow-lg',
+                f.warn && 'border-t-[3px] border-t-warn',
+              ]}
+            >
+              <h3 class="font-display text-lg font-bold text-ink">{f.title}</h3>
+              <p class="mt-2.5 text-sm leading-relaxed text-mute">{f.body}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <!-- 项目指南 -->
+      <nav class="mx-auto grid max-w-6xl gap-8 border-t border-line px-5 pb-24 pt-10 md:grid-cols-3" aria-label="项目指南">
+        {guides.map(([title, desc, path]) => (
+          <a href={href(path)} class="reveal group no-underline">
+            <b class="block font-display text-base text-ink transition-colors group-hover:text-accent">
+              {title}<span class="text-accent"> →</span>
+            </b>
+            <span class="mt-1.5 block text-sm leading-relaxed text-faint">{desc}</span>
+          </a>
+        ))}
+      </nav>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="border-t border-line px-5 py-10">
+      <div class="mx-auto flex max-w-6xl flex-col gap-4 text-sm text-faint md:flex-row md:items-center md:justify-between">
+        <p>社区维护的中文翻译项目，不是 Scriptable 官方文档。API 语义以官方文档为准。</p>
+        <div class="flex gap-5">
+          <a href={href('guide/legal/')} class="transition-colors hover:text-ink">版权说明</a>
+          <a href={href('en/')} class="transition-colors hover:text-ink">English snapshot</a>
+        </div>
+      </div>
+    </footer>
+
+    <script is:inline>
+      const toggle = document.getElementById('theme-toggle');
+      const syncLabel = () => {
+        toggle.textContent = document.documentElement.dataset.theme === 'dark' ? '浅色' : '深色';
+      };
+      toggle.addEventListener('click', () => {
+        const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        document.documentElement.dataset.theme = next;
+        localStorage.setItem('landing-theme', next);
+        syncLabel();
+      });
+      syncLabel();
+    </script>
+  </body>
+</html>

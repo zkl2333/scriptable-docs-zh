@@ -1,0 +1,132 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
+
+/* 设计令牌：双主题变量，经 @theme 注册为 Tailwind 颜色工具类 */
+:root,
+[data-theme='light'] {
+  --bg: #f7f9fc;
+  --raise: rgba(255, 255, 255, 0.92);
+  --ink: #13202b;
+  --mute: #526171;
+  --faint: #71808f;
+  --line: #d8e0e9;
+  --accent: #2762d9;
+  --accent-ink: #12377d;
+  --accent-soft: #dfeaff;
+  --on-accent: #ffffff;
+  --grid-line: rgba(39, 98, 217, 0.05);
+  --shadow: rgba(31, 64, 112, 0.12);
+  --warn: #b34e36;
+}
+
+[data-theme='dark'] {
+  --bg: #101821;
+  --raise: rgba(27, 41, 54, 0.92);
+  --ink: #eef4fa;
+  --mute: #aebdcb;
+  --faint: #788a9b;
+  --line: #263b4c;
+  --accent: #79a6ff;
+  --accent-ink: #d8e5ff;
+  --accent-soft: #142d55;
+  --on-accent: #0c1420;
+  --grid-line: rgba(121, 166, 255, 0.07);
+  --shadow: rgba(0, 0, 0, 0.28);
+  --warn: #f29a83;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-raise: var(--raise);
+  --color-ink: var(--ink);
+  --color-mute: var(--mute);
+  --color-faint: var(--faint);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-accent-soft: var(--accent-soft);
+  --color-on-accent: var(--on-accent);
+  --color-warn: var(--warn);
+  --font-display: 'DIN Alternate', Bahnschrift, 'Avenir Next', 'Microsoft YaHei UI', sans-serif;
+  --font-code: 'Cascadia Code', 'SFMono-Regular', Consolas, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Avenir Next', 'Segoe UI Variable', 'Microsoft YaHei UI', sans-serif;
+}
+
+/* 蓝图网格：品牌背景 */
+.bp-grid {
+  background-color: var(--bg);
+  background-image:
+    linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* hero 顶部径向光晕 */
+.hero-halo {
+  background: radial-gradient(
+    46rem 22rem at 50% 0%,
+    color-mix(in srgb, var(--accent) 9%, transparent),
+    transparent 72%
+  );
+}
+
+::selection {
+  background: color-mix(in srgb, var(--accent) 28%, transparent);
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 0.25rem;
+}
+
+/* 代码块双主题：shiki dual themes 输出 CSS 变量 */
+[data-theme='dark'] .astro-code,
+[data-theme='dark'] .astro-code span {
+  color: var(--shiki-dark) !important;
+  background-color: var(--shiki-dark-bg) !important;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-enter {
+    animation: hero-in 640ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  }
+
+  .hero-enter-1 { animation-delay: 60ms; }
+  .hero-enter-2 { animation-delay: 140ms; }
+  .hero-enter-3 { animation-delay: 220ms; }
+
+  @keyframes hero-in {
+    from { opacity: 0; transform: translateY(1rem); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* 进入视口时浮现；不支持 scroll-driven animations 的浏览器保持静态 */
+  @supports (animation-timeline: view()) {
+    .reveal {
+      animation: rise-in 560ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 45%;
+    }
+
+    @keyframes rise-in {
+      from { opacity: 0; transform: translateY(0.9rem); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
