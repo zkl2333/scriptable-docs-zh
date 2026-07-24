@@ -1,12 +1,52 @@
 ---
-title: "Point（翻译中）"
-description: "Point 的中文翻译正在进行中。"
+title: "Point"
+description: "表示一个点的结构。"
 source: https://docs.scriptable.app/point/
 upstreamLastModified: 2024-11-27
 upstreamHash: f3c43c712e630c209e9150621310db53454bf28c7b372031a3971b4186f2ecf3
-translationStatus: pending
+translationStatus: draft
 ---
 
-# Point
+表示一个点的结构。
 
-> 中文翻译正在进行中。本页尚未完成翻译和人工审校；请先阅读[英文原文快照](../../en/api/point/)。
+该结构封装了二维坐标系中的一个坐标。
+
+## x
+
+X 值。
+
+```js
+x: number
+```
+
+---
+
+## y
+
+Y 值。
+
+```js
+y: number
+```
+
+---
+
+## -new Point
+
+构造一个新点。
+
+```js
+new Point(x: number, y: number)
+```
+
+### Parameters
+
+**x**
+_number_
+X 值。
+
+**y**
+_number_
+Y 值。
+
+---

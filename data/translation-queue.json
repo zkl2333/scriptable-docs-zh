@@ -6,7 +6,7 @@
       "slug": "listwidget",
       "title": "ListWidget",
       "upstreamHash": "81835fd484c1ba212e463d5baf9b04a41c81f38d5e7fd1c6c4b3dbf5c57ba1af",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/listwidget.md",
       "targetFile": "src/content/docs/api/listwidget.md"
     },
@@ -15,7 +15,7 @@
       "slug": "widgetstack",
       "title": "WidgetStack",
       "upstreamHash": "860e99f83408e15aa110cd9cf90c9a532ddd285fb28a65c0d17c1b283978c0ef",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/widgetstack.md",
       "targetFile": "src/content/docs/api/widgetstack.md"
     },
@@ -24,7 +24,7 @@
       "slug": "widgettext",
       "title": "WidgetText",
       "upstreamHash": "d431315bc6a30a6f7cebb5ee528a0571f892d0bc208b78b1d1ec1f2cd0918596",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/widgettext.md",
       "targetFile": "src/content/docs/api/widgettext.md"
     },
@@ -33,7 +33,7 @@
       "slug": "widgetdate",
       "title": "WidgetDate",
       "upstreamHash": "dd368e81da1332cd15a8893c99cb113485a9efd7814b7ab1b91611d45932c172",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/widgetdate.md",
       "targetFile": "src/content/docs/api/widgetdate.md"
     },
@@ -42,7 +42,7 @@
       "slug": "widgetimage",
       "title": "WidgetImage",
       "upstreamHash": "d8e9b1f26609fcb91146d50be02a3be1e62f64bd45f05ef846298e0921781492",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/widgetimage.md",
       "targetFile": "src/content/docs/api/widgetimage.md"
     },
@@ -51,7 +51,7 @@
       "slug": "widgetspacer",
       "title": "WidgetSpacer",
       "upstreamHash": "d005c3bcca880c20f3008f970314e59f25258b401920ff617aa71783f0d2b460",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/widgetspacer.md",
       "targetFile": "src/content/docs/api/widgetspacer.md"
     },
@@ -60,7 +60,7 @@
       "slug": "color",
       "title": "Color",
       "upstreamHash": "2775d909049dc4105fdaade7acc686adb1b7f1b91cb8bc07c172379e7ddf1ba4",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/color.md",
       "targetFile": "src/content/docs/api/color.md"
     },
@@ -69,7 +69,7 @@
       "slug": "font",
       "title": "Font",
       "upstreamHash": "e350219eae654760aad2d10c6e7766a34f90d02eff3cf40fe8290dff2da5746c",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/font.md",
       "targetFile": "src/content/docs/api/font.md"
     },
@@ -78,7 +78,7 @@
       "slug": "sfsymbol",
       "title": "SFSymbol",
       "upstreamHash": "d11d7286444427b1170feeced1e4a8cbd88fa22dab3b128d3b80eeccf9ad8285",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/sfsymbol.md",
       "targetFile": "src/content/docs/api/sfsymbol.md"
     },
@@ -87,7 +87,7 @@
       "slug": "drawcontext",
       "title": "DrawContext",
       "upstreamHash": "011d0e0f3f3de055d6252d5d5bd83833777d89a8095d127716d3a2d2eed70dbb",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/drawcontext.md",
       "targetFile": "src/content/docs/api/drawcontext.md"
     },
@@ -96,7 +96,7 @@
       "slug": "path",
       "title": "Path",
       "upstreamHash": "1bf5054afee3db814fdc2fc2c3f650c5c863118fa2af47a29e782ee5874b692c",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/path.md",
       "targetFile": "src/content/docs/api/path.md"
     },
@@ -105,7 +105,7 @@
       "slug": "lineargradient",
       "title": "LinearGradient",
       "upstreamHash": "19ce2616d0f6cf2c08f47c67ecd9cd9685fa2d93b622c9d427657457e0351a23",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/lineargradient.md",
       "targetFile": "src/content/docs/api/lineargradient.md"
     },
@@ -114,7 +114,7 @@
       "slug": "request",
       "title": "Request",
       "upstreamHash": "3f35a2cb62a7ff8530303f6e174f2028b5d655cedc95d595ba280aa30008f3cd",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/request.md",
       "targetFile": "src/content/docs/api/request.md"
     },
@@ -123,7 +123,7 @@
       "slug": "keychain",
       "title": "Keychain",
       "upstreamHash": "70b50770fe3d3d1447ea32fafc8f7ab6d68e996954a9b96f19dd2dcb6ced6a52",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/keychain.md",
       "targetFile": "src/content/docs/api/keychain.md"
     },
@@ -132,7 +132,7 @@
       "slug": "filemanager",
       "title": "FileManager",
       "upstreamHash": "d2941942b9a7312bcd58e2c63469b6c73bb977c63b4271106ef91a92f8a4ce69",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/filemanager.md",
       "targetFile": "src/content/docs/api/filemanager.md"
     },
@@ -141,7 +141,7 @@
       "slug": "script",
       "title": "Script",
       "upstreamHash": "53aa20cd2ff862f284efec56fdedae440808c6f7677e1fb2b59d252ba440af39",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/script.md",
       "targetFile": "src/content/docs/api/script.md"
     },
@@ -150,7 +150,7 @@
       "slug": "config",
       "title": "config",
       "upstreamHash": "91a5bc0228e8159662196f9ec95d9de8e19ed01f5c2b5c0a44639870557ba61f",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/config.md",
       "targetFile": "src/content/docs/api/config.md"
     },
@@ -159,7 +159,7 @@
       "slug": "args",
       "title": "args",
       "upstreamHash": "de47b83ba225f2fe4d41f7cf55359954ee908adb867b8f0b3f78b285f07628f9",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/args.md",
       "targetFile": "src/content/docs/api/args.md"
     },
@@ -168,7 +168,7 @@
       "slug": "alert",
       "title": "Alert",
       "upstreamHash": "f43de6c375867cdd839e9cdde63854d3446e52d16863d07599937e6c70bd411c",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/alert.md",
       "targetFile": "src/content/docs/api/alert.md"
     },
@@ -177,7 +177,7 @@
       "slug": "calendar",
       "title": "Calendar",
       "upstreamHash": "89a039bdf7174bb9e4e999354af4b435202d4e756b1e3a96c478dac0b4b14d12",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/calendar.md",
       "targetFile": "src/content/docs/api/calendar.md"
     },
@@ -186,7 +186,7 @@
       "slug": "calendarevent",
       "title": "CalendarEvent",
       "upstreamHash": "f3d7a4cd789b0e3558f3126935227252690a280159b7eb11dd95553a0db6418c",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/calendarevent.md",
       "targetFile": "src/content/docs/api/calendarevent.md"
     },
@@ -195,7 +195,7 @@
       "slug": "callbackurl",
       "title": "CallbackURL",
       "upstreamHash": "006f57b3ce1077b1d3da696b80c9dedd63c247476ae762e33c2e3b814bf58fd5",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/callbackurl.md",
       "targetFile": "src/content/docs/api/callbackurl.md"
     },
@@ -204,7 +204,7 @@
       "slug": "console",
       "title": "console",
       "upstreamHash": "1d893b729dc6996993c03410a70d657ec4ad45183fc2f03ce380ed5e585374bb",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/console.md",
       "targetFile": "src/content/docs/api/console.md"
     },
@@ -213,7 +213,7 @@
       "slug": "contact",
       "title": "Contact",
       "upstreamHash": "287616b5df5d2e80aaa9205db92e7ed08470d0da9a60783c3eccbd5a1bdc4340",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/contact.md",
       "targetFile": "src/content/docs/api/contact.md"
     },
@@ -222,7 +222,7 @@
       "slug": "contactscontainer",
       "title": "ContactsContainer",
       "upstreamHash": "af25acb04f4841e779a57cfdefffb25ac5e5b15e64b7f1cee9bae2a5a827714d",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/contactscontainer.md",
       "targetFile": "src/content/docs/api/contactscontainer.md"
     },
@@ -231,7 +231,7 @@
       "slug": "contactsgroup",
       "title": "ContactsGroup",
       "upstreamHash": "6bcf98c15ccab6c7f3fd33c96659a92092e8f7db55d1a101728910cc3d4bf111",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/contactsgroup.md",
       "targetFile": "src/content/docs/api/contactsgroup.md"
     },
@@ -240,7 +240,7 @@
       "slug": "data",
       "title": "Data",
       "upstreamHash": "46ba3d47e1a37685712b132c0fdfeb9fcebb1126826a76a4835009419c9fb21d",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/data.md",
       "targetFile": "src/content/docs/api/data.md"
     },
@@ -249,7 +249,7 @@
       "slug": "dateformatter",
       "title": "DateFormatter",
       "upstreamHash": "fa061c9ab5c649f9d7b385dad7ae5dcb16622b91b6b7099b100722ed42d1fa71",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/dateformatter.md",
       "targetFile": "src/content/docs/api/dateformatter.md"
     },
@@ -258,7 +258,7 @@
       "slug": "datepicker",
       "title": "DatePicker",
       "upstreamHash": "cbc329465f287428f0caea8e2ae1173b9cd5c36581099788ee29dbe4f7397bf9",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/datepicker.md",
       "targetFile": "src/content/docs/api/datepicker.md"
     },
@@ -267,7 +267,7 @@
       "slug": "device",
       "title": "Device",
       "upstreamHash": "56e722fe0277006ce35be5e20de52f8f3709fc4754c267ffb7b48c3f5ed587cf",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/device.md",
       "targetFile": "src/content/docs/api/device.md"
     },
@@ -276,7 +276,7 @@
       "slug": "dictation",
       "title": "Dictation",
       "upstreamHash": "a955a4f4f7929861e39280391c82c95cb854c9f4e3376ebd82c4351ae35edf66",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/dictation.md",
       "targetFile": "src/content/docs/api/dictation.md"
     },
@@ -285,7 +285,7 @@
       "slug": "documentpicker",
       "title": "DocumentPicker",
       "upstreamHash": "1897a6a06cef2c3cc75c92433337b1017dfeb0c7ca0ccac626be900b4a291616",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/documentpicker.md",
       "targetFile": "src/content/docs/api/documentpicker.md"
     },
@@ -294,7 +294,7 @@
       "slug": "image",
       "title": "Image",
       "upstreamHash": "c90ba24baa39b4677c4c717b4be4a5863066299cafc2495bc4aa8d528af102cb",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/image.md",
       "targetFile": "src/content/docs/api/image.md"
     },
@@ -303,7 +303,7 @@
       "slug": "importmodule",
       "title": "importModule",
       "upstreamHash": "c5986c53baffc4bf38c785c697aa7b9b75c9bed5bd3fb5f393aec5330f640140",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/importmodule.md",
       "targetFile": "src/content/docs/api/importmodule.md"
     },
@@ -312,7 +312,7 @@
       "slug": "location",
       "title": "Location",
       "upstreamHash": "06581ab659aaeb573f73f40221080a55fd480ec28071e2f6362868201ad2d49b",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/location.md",
       "targetFile": "src/content/docs/api/location.md"
     },
@@ -321,7 +321,7 @@
       "slug": "mail",
       "title": "Mail",
       "upstreamHash": "c22a2c392401ac01c9d2ec6435ba78f7047375b3003206cf5a680b3f69973b58",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/mail.md",
       "targetFile": "src/content/docs/api/mail.md"
     },
@@ -330,7 +330,7 @@
       "slug": "message",
       "title": "Message",
       "upstreamHash": "d7ae6fe3db8374ca7a261fda43e0253e59abaaab4ca1ac69dd6332b9c006abcb",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/message.md",
       "targetFile": "src/content/docs/api/message.md"
     },
@@ -339,7 +339,7 @@
       "slug": "module",
       "title": "module",
       "upstreamHash": "dc8aa075751c111ece0819e18a96962997b4b968d2888aee06643676e0673d53",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/module.md",
       "targetFile": "src/content/docs/api/module.md"
     },
@@ -348,7 +348,7 @@
       "slug": "notification",
       "title": "Notification",
       "upstreamHash": "4b1aa4e92c7f08e34f671e7316b4715a8877f4d514489827a7d52be18562c12d",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/notification.md",
       "targetFile": "src/content/docs/api/notification.md"
     },
@@ -357,7 +357,7 @@
       "slug": "overview",
       "title": "Scriptable Docs",
       "upstreamHash": "7645689d715dab4bf70a9981f4a6dcb521ed7acc0da4406c9de94133b41e63c9",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/overview.md",
       "targetFile": "src/content/docs/api/overview.md"
     },
@@ -366,7 +366,7 @@
       "slug": "pasteboard",
       "title": "Pasteboard",
       "upstreamHash": "6296be48dee52304d0c0e2b401841db409021f8bad8613c2ff694a66d66dbdd7",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/pasteboard.md",
       "targetFile": "src/content/docs/api/pasteboard.md"
     },
@@ -375,7 +375,7 @@
       "slug": "photos",
       "title": "Photos",
       "upstreamHash": "b9c89d5a260c003d77ce2ba9a3a66ea4b4a4ad8bee12a6f2feef8b3e76b41913",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/photos.md",
       "targetFile": "src/content/docs/api/photos.md"
     },
@@ -384,7 +384,7 @@
       "slug": "point",
       "title": "Point",
       "upstreamHash": "f3c43c712e630c209e9150621310db53454bf28c7b372031a3971b4186f2ecf3",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/point.md",
       "targetFile": "src/content/docs/api/point.md"
     },
@@ -393,7 +393,7 @@
       "slug": "quicklook",
       "title": "QuickLook",
       "upstreamHash": "473038fb14ae30f58ebdd9340a1d35d0d5153390aaffaa6f0f0e0137a2052130",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/quicklook.md",
       "targetFile": "src/content/docs/api/quicklook.md"
     },
@@ -402,7 +402,7 @@
       "slug": "rect",
       "title": "Rect",
       "upstreamHash": "85c38f9f57fd0a0b76021c3875a7c321ebbc70c2c2809faaeaf61ceeb8d3ec33",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/rect.md",
       "targetFile": "src/content/docs/api/rect.md"
     },
@@ -411,7 +411,7 @@
       "slug": "recurrencerule",
       "title": "RecurrenceRule",
       "upstreamHash": "edb356e82dad949e70665910f1d8bf2f339be483db6c1fd6e24b86f0b8217eda",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/recurrencerule.md",
       "targetFile": "src/content/docs/api/recurrencerule.md"
     },
@@ -420,7 +420,7 @@
       "slug": "relativedatetimeformatter",
       "title": "RelativeDateTimeFormatter",
       "upstreamHash": "b0c5e1766b799ba73a1f1ec926eb399b19aa22f8359406f01be276ad6e16d255",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/relativedatetimeformatter.md",
       "targetFile": "src/content/docs/api/relativedatetimeformatter.md"
     },
@@ -429,7 +429,7 @@
       "slug": "reminder",
       "title": "Reminder",
       "upstreamHash": "451a89c4dc9fc77a0181b19650865638da3507b1cb4547a5c97f2aec1f0006dc",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/reminder.md",
       "targetFile": "src/content/docs/api/reminder.md"
     },
@@ -438,7 +438,7 @@
       "slug": "safari",
       "title": "Safari",
       "upstreamHash": "f45adc6708679b57a64d1c229df9ebade2396cd4c1c67f804693d6dc467325e1",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/safari.md",
       "targetFile": "src/content/docs/api/safari.md"
     },
@@ -447,7 +447,7 @@
       "slug": "sharesheet",
       "title": "ShareSheet",
       "upstreamHash": "1e14a4da8de7a747189590538fc52f2b2f37230e0295a12dd749bd1cdd52c01c",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/sharesheet.md",
       "targetFile": "src/content/docs/api/sharesheet.md"
     },
@@ -456,7 +456,7 @@
       "slug": "size",
       "title": "Size",
       "upstreamHash": "0b4b64bc5b98c7fbb80386b6dca9ae4de4145e548e04eaa7e7cef36a2bcf1cd4",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/size.md",
       "targetFile": "src/content/docs/api/size.md"
     },
@@ -465,7 +465,7 @@
       "slug": "speech",
       "title": "Speech",
       "upstreamHash": "73631ea0b9b1d9f23621483c77d71b0df8d569999770cbf99172e481ba541456",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/speech.md",
       "targetFile": "src/content/docs/api/speech.md"
     },
@@ -474,7 +474,7 @@
       "slug": "textfield",
       "title": "TextField",
       "upstreamHash": "3c37a53a05bab46019f8b11e1c584c087a51039dc64be2c423df256dbea539c6",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/textfield.md",
       "targetFile": "src/content/docs/api/textfield.md"
     },
@@ -483,7 +483,7 @@
       "slug": "timer",
       "title": "Timer",
       "upstreamHash": "fdfa19370f32c1dfb9f5c662c1bf7a47892cecc7e7bfed14046cd224554bb895",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/timer.md",
       "targetFile": "src/content/docs/api/timer.md"
     },
@@ -492,7 +492,7 @@
       "slug": "uitable",
       "title": "UITable",
       "upstreamHash": "2147eb46bb84798e2d47a008b2e07df8a87181d598eaa30256668bd3d8a9cd55",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/uitable.md",
       "targetFile": "src/content/docs/api/uitable.md"
     },
@@ -501,7 +501,7 @@
       "slug": "uitablecell",
       "title": "UITableCell",
       "upstreamHash": "cf71b06c1404d2a4e529fedb2fce510911cf5be3ccc0e6a23cbff491f0154ed9",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/uitablecell.md",
       "targetFile": "src/content/docs/api/uitablecell.md"
     },
@@ -510,7 +510,7 @@
       "slug": "uitablerow",
       "title": "UITableRow",
       "upstreamHash": "87541698616caac2981e261f1f6fa338eeffc7c7910cba6549c865763b9647e3",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/uitablerow.md",
       "targetFile": "src/content/docs/api/uitablerow.md"
     },
@@ -519,7 +519,7 @@
       "slug": "urlscheme",
       "title": "URLScheme",
       "upstreamHash": "5faec59602a1ea3187add0e8a7e0ed61b04699c9dbc88ec09cd4f913aa8cecbb",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/urlscheme.md",
       "targetFile": "src/content/docs/api/urlscheme.md"
     },
@@ -528,7 +528,7 @@
       "slug": "uuid",
       "title": "UUID",
       "upstreamHash": "afa9aeb0805b1293a3c41ffe6b6a302836561495ac44eeb6e180a4c94ec97d18",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/uuid.md",
       "targetFile": "src/content/docs/api/uuid.md"
     },
@@ -537,7 +537,7 @@
       "slug": "webview",
       "title": "WebView",
       "upstreamHash": "d2c7f060de71b5ad38738636b2b217b6ae42c077bd1873c4c6a0c73eba5d6f57",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/webview.md",
       "targetFile": "src/content/docs/api/webview.md"
     },
@@ -546,7 +546,7 @@
       "slug": "xmlparser",
       "title": "XMLParser",
       "upstreamHash": "daca221f37232534a56479948dce9150073daacee349bc3797dab02a5c0721cb",
-      "status": "pending",
+      "status": "draft",
       "sourceFile": "src/content/docs/en/api/xmlparser.md",
       "targetFile": "src/content/docs/api/xmlparser.md"
     }
