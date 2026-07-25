@@ -23,18 +23,18 @@ const features = [
 ];
 
 const quickApis = [
-  ['ListWidget', '主屏幕小组件', 'api/listwidget/'],
-  ['Alert', '弹窗与操作菜单', 'api/alert/'],
-  ['FileManager', '文件与 iCloud', 'api/filemanager/'],
-  ['Notification', '定时通知', 'api/notification/'],
-  ['UITable', '脚本内表格界面', 'api/uitable/'],
-  ['Calendar', '日历与日程', 'api/calendar/'],
-  ['Photos', '相册读取与保存', 'api/photos/'],
-  ['WebView', '网页加载与交互', 'api/webview/'],
-  ['DrawContext', '画布绘制图片', 'api/drawcontext/'],
-  ['Keychain', '钥匙串存储', 'api/keychain/'],
-  ['SFSymbol', '系统图标', 'api/sfsymbol/'],
-  ['Speech', '语音合成', 'api/speech/'],
+  ['ListWidget', '主屏幕小组件', 'api/listwidget/', '界面'],
+  ['Alert', '弹窗与操作菜单', 'api/alert/', '界面'],
+  ['FileManager', '文件与 iCloud', 'api/filemanager/', '系统'],
+  ['Notification', '定时通知', 'api/notification/', '系统'],
+  ['UITable', '脚本内表格界面', 'api/uitable/', '界面'],
+  ['Calendar', '日历与日程', 'api/calendar/', '数据'],
+  ['Photos', '相册读取与保存', 'api/photos/', '媒体'],
+  ['WebView', '网页加载与交互', 'api/webview/', '界面'],
+  ['DrawContext', '画布绘制图片', 'api/drawcontext/', '媒体'],
+  ['Keychain', '钥匙串存储', 'api/keychain/', '系统'],
+  ['SFSymbol', '系统图标', 'api/sfsymbol/', '界面'],
+  ['Speech', '语音合成', 'api/speech/', '系统'],
 ];
 
 const sample = `const widget = new ListWidget()
@@ -94,9 +94,6 @@ Script.setWidget(widget)`;
         <h1 class="hero-enter hero-enter-2 font-display text-4xl font-bold tracking-tighter text-accent sm:text-5xl md:text-7xl">
           Scriptable <span class="whitespace-nowrap">中文文档</span>
         </h1>
-        <p class="hero-enter hero-enter-2 mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-mute">
-          把 iOS 自动化说清楚。代码和签名保持原样，复杂概念用中文重新组织。
-        </p>
         <div class="hero-enter hero-enter-3 mt-9 flex flex-wrap items-center justify-center gap-4">
           <a
             href={href('api/')}
@@ -115,23 +112,41 @@ Script.setWidget(widget)`;
 
       <!-- 组件树 -->
       <section class="px-5 pb-20">
-        <div class="relative mx-auto grid max-w-4xl grid-cols-1 items-center gap-3 rounded-2xl border border-line bg-raise p-6 pt-7 shadow-xl md:grid-cols-[1.15fr_auto_1fr_auto_0.8fr]">
+        <div class="tree-stage relative mx-auto max-w-4xl rounded-2xl border border-line bg-raise p-6 pt-8 shadow-xl md:p-8 md:pt-9">
           <span class="absolute -top-3 left-5 bg-bg px-2 font-code text-[0.65rem] tracking-widest text-accent">
             WIDGET TREE / 组件树
           </span>
-          <div class="rounded-lg border border-line border-l-4 border-l-accent bg-bg px-4 py-3 transition-colors hover:border-accent">
-            <small class="mb-1 block font-code text-[0.58rem] tracking-widest text-faint">ROOT</small>
-            <code class="block truncate font-code text-sm font-semibold text-ink">new ListWidget()</code>
-          </div>
-          <span class="text-center font-code font-bold text-accent max-md:rotate-90" aria-hidden="true">→</span>
-          <div class="rounded-lg border border-line border-l-4 border-l-accent bg-bg px-4 py-3 transition-colors hover:border-accent">
-            <small class="mb-1 block font-code text-[0.58rem] tracking-widest text-faint">LAYOUT</small>
-            <code class="block truncate font-code text-sm font-semibold text-ink">widget.addStack()</code>
-          </div>
-          <span class="text-center font-code font-bold text-accent max-md:rotate-90" aria-hidden="true">→</span>
-          <div class="rounded-lg border border-line border-l-4 border-l-accent bg-bg px-4 py-3 transition-colors hover:border-accent">
-            <small class="mb-1 block font-code text-[0.58rem] tracking-widest text-faint">CONTENT</small>
-            <code class="block truncate font-code text-sm font-semibold text-ink">stack.addText()</code>
+          <div class="grid items-center gap-8 md:grid-cols-[1.3fr_1fr] md:gap-10">
+            <ol class="widget-tree" aria-label="ListWidget 代码对应的组件结构树">
+              <li class="tree-item">
+                <span class="tree-badge tree-badge--root">ROOT</span>
+                <code class="tree-code font-semibold">new ListWidget()</code>
+              </li>
+              <li class="tree-item tree-item--1 tree-item--style">
+                <span class="tree-badge">STYLE</span>
+                <code class="tree-code">widget.backgroundColor = new Color(<span class="tree-str">"#2762d9"</span>)</code>
+              </li>
+              <li class="tree-item tree-item--1">
+                <span class="tree-badge">LAYOUT</span>
+                <code class="tree-code">widget.addStack()</code>
+              </li>
+              <li class="tree-item tree-item--2 tree-item--content">
+                <span class="tree-badge">CONTENT</span>
+                <code class="tree-code">stack.addText(<span class="tree-str">"你好，主屏幕"</span>)</code>
+              </li>
+              <li class="tree-item tree-item--1">
+                <span class="tree-badge">RENDER</span>
+                <code class="tree-code">Script.setWidget(widget)</code>
+              </li>
+            </ol>
+            <figure class="widget-mock" aria-label="这段代码渲染出的小组件预览">
+              <div class="widget-mock-screen">
+                <span class="widget-mock-text">你好，主屏幕</span>
+              </div>
+              <figcaption class="mt-3 font-code text-[0.6rem] tracking-widest text-faint">
+                RENDER OUTPUT / 渲染结果
+              </figcaption>
+            </figure>
           </div>
         </div>
       </section>
@@ -176,24 +191,31 @@ Script.setWidget(widget)`;
 
       <!-- 常用 API -->
       <section class="mx-auto max-w-6xl px-5 pb-24">
-        <div class="reveal mb-8">
-          <h2 class="font-display text-3xl font-bold tracking-tight text-ink md:text-4xl">从常用 API 开始</h2>
-          <p class="mt-3 text-mute">已覆盖 61 个官方页面，以下是写得最多的几类场景。</p>
+        <div class="reveal mb-8 flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <h2 class="font-display text-3xl font-bold tracking-tight text-ink md:text-4xl">从常用 API 开始</h2>
+            <p class="mt-3 text-mute">已覆盖 61 个官方页面，以下是写得最多的几类场景。</p>
+          </div>
+          <a href={href('api/')} class="font-semibold text-accent no-underline hover:underline hover:underline-offset-4">
+            查看全部 61 个页面 →
+          </a>
         </div>
         <div class="grid grid-cols-2 gap-3 md:grid-cols-4">
-          {quickApis.map(([name, desc, path]) => (
+          {quickApis.map(([name, desc, path, tag], i) => (
             <a
               href={href(path)}
-              class="reveal group rounded-lg border border-line bg-raise p-4 no-underline transition-all hover:-translate-y-0.5 hover:border-accent"
+              class="api-card reveal group rounded-lg border border-line bg-raise p-4 pb-9 no-underline transition-all hover:-translate-y-0.5 hover:border-accent"
             >
+              <div class="mb-2.5 flex items-center justify-between gap-2">
+                <span class="api-card-num">{String(i + 1).padStart(2, '0')}</span>
+                <span class="api-card-tag">{tag}</span>
+              </div>
               <code class="block font-code text-sm font-semibold text-ink transition-colors group-hover:text-accent">{name}</code>
               <span class="mt-1 block text-xs text-faint">{desc}</span>
+              <span class="api-card-arrow" aria-hidden="true">→</span>
             </a>
           ))}
         </div>
-        <a href={href('api/')} class="reveal mt-6 inline-block font-semibold text-accent no-underline hover:underline hover:underline-offset-4">
-          查看全部 61 个页面 →
-        </a>
       </section>
 
       <!-- 项目能力 -->
