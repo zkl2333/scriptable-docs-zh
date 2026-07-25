@@ -5,6 +5,21 @@ import { Code } from 'astro:components';
 const base = import.meta.env.BASE_URL;
 const href = (path = '') => `${base}${path}`;
 
+const features = [
+  {
+    title: '与官方同步',
+    body: '页面跟随官方文档更新，每个页面底部标注内容的最近更新时间。',
+  },
+  {
+    title: '术语统一',
+    body: 'Widget、Stack、Tint、Accessory 等概念全站固定译法，避免同一 API 多种叫法。',
+  },
+  {
+    title: '代码保持原样',
+    body: '类名、方法签名和代码块与官方文档逐字一致，可以直接复制到脚本里运行。',
+  },
+];
+
 const quickApis = [
   ['ListWidget', '主屏幕小组件', 'api/listwidget/'],
   ['Alert', '弹窗与操作菜单', 'api/alert/'],
@@ -18,28 +33,6 @@ const quickApis = [
   ['Keychain', '钥匙串存储', 'api/keychain/'],
   ['SFSymbol', '系统图标', 'api/sfsymbol/'],
   ['Speech', '语音合成', 'api/speech/'],
-];
-
-const features = [
-  {
-    title: '可追踪上游',
-    body: '从官方 sitemap 同步，每个页面记录更新时间与 SHA-256，变化会进入翻译队列。',
-    warn: true,
-  },
-  {
-    title: '术语统一',
-    body: 'Widget、Stack、Tint、Accessory 等概念拥有固定译法，避免同一 API 多种叫法。',
-  },
-  {
-    title: '签名可验证',
-    body: '中文页面的代码块必须与官方快照逐项一致，发布前自动阻止过期翻译。',
-  },
-];
-
-const guides = [
-  ['同步与翻译流程', '快照如何生成、翻译如何排队与验证', 'guide/workflow/'],
-  ['翻译与 AI 优化规范', '哪些内容可以重写，哪些必须保持原样', 'guide/translation-policy/'],
-  ['内容与版权边界', '本仓库与官方文档的关系说明', 'guide/legal/'],
 ];
 
 const sample = `const widget = new ListWidget()
@@ -77,7 +70,6 @@ Script.setWidget(widget)`;
         </a>
         <nav class="flex items-center gap-5 text-sm">
           <a href={href('api/')} class="hidden text-mute transition-colors hover:text-ink sm:inline">API 参考</a>
-          <a href={href('guide/workflow/')} class="hidden text-mute transition-colors hover:text-ink sm:inline">项目指南</a>
           <a href={href('en/')} class="hidden text-mute transition-colors hover:text-ink sm:inline">English</a>
           <button
             id="theme-toggle"
@@ -95,7 +87,7 @@ Script.setWidget(widget)`;
       <!-- Hero -->
       <section class="hero-halo px-5 pb-16 pt-24 text-center md:pt-28">
         <p class="hero-enter hero-enter-1 mx-auto mb-6 inline-block rounded-full border border-line bg-raise px-3.5 py-1.5 font-code text-xs text-accent">
-          61 个 API 页面 · 与官方快照同步校验
+          61 个 API 页面 · 跟随官方文档更新
         </p>
         <h1 class="hero-enter hero-enter-2 font-display text-4xl font-bold tracking-tighter text-accent sm:text-5xl md:text-7xl">
           Scriptable <span class="whitespace-nowrap">中文文档</span>
@@ -111,10 +103,10 @@ Script.setWidget(widget)`;
             浏览 API 参考 →
           </a>
           <a
-            href={href('guide/workflow/')}
+            href={href('en/')}
             class="rounded-lg border border-line bg-raise px-6 py-3 font-semibold text-ink no-underline transition-colors hover:border-accent hover:text-accent"
           >
-            了解翻译流程
+            English snapshot
           </a>
         </div>
       </section>
@@ -206,38 +198,20 @@ Script.setWidget(widget)`;
       <section class="mx-auto max-w-6xl px-5 pb-24">
         <div class="grid gap-4 md:grid-cols-3">
           {features.map((f) => (
-            <article
-              class:list={[
-                'reveal rounded-xl border border-line bg-raise p-6 transition-all hover:-translate-y-0.5 hover:shadow-lg',
-                f.warn && 'border-t-[3px] border-t-warn',
-              ]}
-            >
+            <article class="reveal rounded-xl border border-line bg-raise p-6 transition-all hover:-translate-y-0.5 hover:shadow-lg">
               <h3 class="font-display text-lg font-bold text-ink">{f.title}</h3>
               <p class="mt-2.5 text-sm leading-relaxed text-mute">{f.body}</p>
             </article>
           ))}
         </div>
       </section>
-
-      <!-- 项目指南 -->
-      <nav class="mx-auto grid max-w-6xl gap-8 border-t border-line px-5 pb-24 pt-10 md:grid-cols-3" aria-label="项目指南">
-        {guides.map(([title, desc, path]) => (
-          <a href={href(path)} class="reveal group no-underline">
-            <b class="block font-display text-base text-ink transition-colors group-hover:text-accent">
-              {title}<span class="text-accent"> →</span>
-            </b>
-            <span class="mt-1.5 block text-sm leading-relaxed text-faint">{desc}</span>
-          </a>
-        ))}
-      </nav>
     </main>
 
     <!-- 页脚 -->
     <footer class="border-t border-line px-5 py-10">
       <div class="mx-auto flex max-w-6xl flex-col gap-4 text-sm text-faint md:flex-row md:items-center md:justify-between">
-        <p>社区维护的中文翻译项目，不是 Scriptable 官方文档。API 语义以官方文档为准。</p>
+        <p>社区维护的中文文档，不是 Scriptable 官方站点。API 语义以官方文档为准。</p>
         <div class="flex gap-5">
-          <a href={href('guide/legal/')} class="transition-colors hover:text-ink">版权说明</a>
           <a href={href('en/')} class="transition-colors hover:text-ink">English snapshot</a>
         </div>
       </div>

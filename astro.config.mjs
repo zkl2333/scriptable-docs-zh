@@ -47,15 +47,6 @@ export default defineConfig({
       },
       sidebar: [
         {
-          label: '项目指南',
-          translations: { 'en-US': 'Project guide' },
-          items: [
-            { slug: 'guide/workflow' },
-            { slug: 'guide/translation-policy' },
-            { slug: 'guide/legal' },
-          ],
-        },
-        {
           label: 'API 参考',
           translations: { 'en-US': 'API reference' },
           items: buildApiSidebar(),

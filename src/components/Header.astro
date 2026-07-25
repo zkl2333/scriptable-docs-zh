@@ -19,7 +19,6 @@ const isZh = !path.startsWith(`${base}en/`);
 const localePrefix = isZh ? '' : 'en/';
 const links = [
   { href: `${base}${localePrefix}api/`, label: isZh ? 'API 参考' : 'API reference', match: 'api' },
-  { href: `${base}${localePrefix}guide/workflow/`, label: isZh ? '项目指南' : 'Project guide', match: 'guide' },
 ];
 const isActive = (match) => path.includes(`/${match}/`);
 ---

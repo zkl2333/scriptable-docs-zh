@@ -1,12 +1,10 @@
 ---
-title: 中文 API 翻译进度
-description: Scriptable 中文 API 的翻译覆盖范围与维护状态。
+title: API 参考
+description: Scriptable 提供的全部对象、组件与全局函数。
 sidebar:
   order: 0
 ---
 
-# 中文 API 翻译进度
+这里收录 Scriptable 的全部公开 API：主屏幕小组件、界面组件、数据存储、系统服务等。左侧按类别分组浏览，或使用顶部搜索直接查找成员。
 
-当前已覆盖 61 个 Scriptable API 页面。每个译文保留上游来源链接、内容哈希及与英文快照一致的代码块和 API 签名。
-
-页面状态由维护者自行使用：`draft` 表示已提供译文，`reviewed` 可用于记录额外核对，`pending` 表示尚未提供完整中文内容。状态不会限制页面发布。
+类名、属性名、方法名和代码示例均与官方文档保持一致，可以直接复制到脚本中运行。

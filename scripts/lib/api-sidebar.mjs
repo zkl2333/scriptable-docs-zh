@@ -154,12 +154,19 @@ export const buildApiSidebar = () => {
     });
   }
 
+  const [first, ...otherGroups] = groups;
   return [
     {
-      slug: 'api',
-      label: '翻译进度与状态',
-      translations: { 'en-US': 'Translation status' },
+      ...first,
+      items: [
+        {
+          slug: 'api',
+          label: 'API 参考',
+          translations: { 'en-US': 'API reference' },
+        },
+        ...first.items,
+      ],
     },
-    ...groups,
+    ...otherGroups,
   ];
 };
