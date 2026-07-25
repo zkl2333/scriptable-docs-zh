@@ -40,10 +40,19 @@ html {
 
 body {
   background-color: var(--sl-color-black);
+}
+
+/* 蓝图网格从顶栏下沿开始，避免网格线贴着 header 下边框形成双线 */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 4rem 0 0 0;
+  z-index: -1;
   background-image:
     linear-gradient(var(--blueprint-line) 1px, transparent 1px),
     linear-gradient(90deg, var(--blueprint-line) 1px, transparent 1px);
   background-size: 28px 28px;
+  pointer-events: none;
 }
 
 /* 正文落在实底上，蓝图网格只留在两侧与侧边栏，保证阅读信噪比 */

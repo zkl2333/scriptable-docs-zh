@@ -60,13 +60,21 @@ body {
   font-family: 'Avenir Next', 'Segoe UI Variable', 'Microsoft YaHei UI', sans-serif;
 }
 
-/* 蓝图网格：品牌背景 */
+/* 蓝图网格：品牌背景，从顶栏下沿开始避免双横线 */
 .bp-grid {
   background-color: var(--bg);
+}
+
+.bp-grid::before {
+  content: '';
+  position: fixed;
+  inset: 4rem 0 0 0;
+  z-index: -1;
   background-image:
     linear-gradient(var(--grid-line) 1px, transparent 1px),
     linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
   background-size: 28px 28px;
+  pointer-events: none;
 }
 
 /* hero 顶部径向光晕 */
