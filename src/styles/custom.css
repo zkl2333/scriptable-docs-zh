@@ -55,9 +55,9 @@ body::before {
   pointer-events: none;
 }
 
-/* 正文落在实底上，蓝图网格只留在两侧与侧边栏，保证阅读信噪比 */
+/* 正文区域保留隐约的蓝图网格，同时不干扰阅读 */
 main[data-pagefind-body] {
-  background: var(--sl-color-black);
+  background: color-mix(in srgb, var(--sl-color-black) 88%, transparent);
 }
 
 ::selection {
