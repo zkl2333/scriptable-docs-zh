@@ -25,13 +25,13 @@ static open(types: [string]): Promise<[string]>
 
 返回的 Promise 完成时将提供所选文档的路径。使用 FileManager 实例读取文件的内容。
 
-### Parameters
+### 参数
 
 **types**
 _[string]_
 要选择的文件类型。使用 UTI 指定。默认为所有文件。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供所选文档路径的 Promise。
@@ -50,7 +50,7 @@ static openFile(): Promise<string>
 
 返回的 Promise 完成时将提供所选文件的路径。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供所选文件路径的 Promise。
@@ -69,7 +69,7 @@ static openFolder(): Promise<string>
 
 返回的 Promise 完成时将提供所选文件夹的路径。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供所选文件夹路径的 Promise。
@@ -86,13 +86,13 @@ static export(path: string): Promise<[string]>
 
 将文件导出为文档。呈现一个选择器，提示选择导出文档的目标位置。
 
-### Parameters
+### 参数
 
 **path**
 _string_
 要导出的文件路径。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供所选文件目标路径的 Promise。
@@ -109,7 +109,7 @@ static exportString(content: string, name: string): Promise<[string]>
 
 将字符串导出为新文件。可以选择指定文件名。呈现一个选择器，提示选择导出文档的目标位置。
 
-### Parameters
+### 参数
 
 **content**
 _string_
@@ -119,7 +119,7 @@ _string_
 _string_
 可选的导出文档名称。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供所选目标路径的 Promise。
@@ -136,7 +136,7 @@ static exportImage(image: Image, name: string): Promise<[string]>
 
 将图像导出为新文件。可以选择指定文件名。呈现一个选择器，提示选择导出文档的目标位置。
 
-### Parameters
+### 参数
 
 **image**
 _Image_
@@ -146,7 +146,7 @@ _Image_
 _string_
 可选的导出图像名称。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供所选目标路径的 Promise。
@@ -163,7 +163,7 @@ static exportData(data: Data, name: string): Promise<[string]>
 
 将数据导出为新文件。可以选择指定文件名。呈现一个选择器，提示选择导出文档的目标位置。
 
-### Parameters
+### 参数
 
 **data**
 _Data_
@@ -173,7 +173,7 @@ _Data_
 _string_
 可选的导出文件名称。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供所选目标路径的 Promise。

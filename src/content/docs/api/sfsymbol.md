@@ -37,13 +37,13 @@ SF Symbol 是 Apple 的可配置图标，旨在与 San Francisco 字体完美搭
 
 符号通过其名称引用。你可以在 [Apple 的 macOS 版 SF Symbols 应用](https://developer.apple.com/sf-symbols/)中找到符号名称。也可以在 iOS 上的 [SF Symbols Browser](https://apps.apple.com/us/app/sf-symbols-browser/id1491161336) 和 [San Fransymbols](https://apps.apple.com/us/app/san-fransymbols/id1504761986) 应用中浏览符号名称。
 
-### Parameters
+### 参数
 
 **symbolName**
 _string_
 符号的名称。
 
-### Return value
+### 返回值
 
 _SFSymbol_
 构造的 SF Symbol；如果不存在该名称的符号，则返回 null。

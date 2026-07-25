@@ -19,7 +19,7 @@ static speak(text: string)
 
 朗读文本。
 
-### Parameters
+### 参数
 
 **text**
 _string_

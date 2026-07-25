@@ -535,13 +535,13 @@ static all(containers: [ContactsContainer]): Promise<[Contact]>
 
 获取指定容器中的联系人。一个联系人只能在一个容器中。
 
-### Parameters
+### 参数
 
 **containers**
 _[ContactsContainer]_
 要从中获取联系人的容器。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供联系人数组的 Promise。
@@ -558,13 +558,13 @@ static inGroups(groups: [ContactsGroup]): Promise<[Contact]>
 
 获取指定联系人群组中的联系人。一个联系人可以属于多个群组。
 
-### Parameters
+### 参数
 
 **groups**
 _[ContactsGroup]_
 要从中获取联系人的群组。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供联系人数组的 Promise。
@@ -583,7 +583,7 @@ static add(contact: Contact, containerIdentifier: string)
 
 出于性能考虑，最好批量更改通讯录。因此，你应将所有联系人及联系人群组的更新、插入和删除操作排队，尽可能形成大批量，然后在你希望将更改持久化到通讯录时调用 `Contact.persistChanges()`。
 
-### Parameters
+### 参数
 
 **contact**
 _Contact_
@@ -607,7 +607,7 @@ static update(contact: Contact)
 
 出于性能考虑，最好批量更改通讯录。因此，你应将所有联系人及联系人群组的更新、插入和删除操作排队，尽可能形成大批量，然后在你希望将更改持久化到通讯录时调用 `Contact.persistChanges()`。
 
-### Parameters
+### 参数
 
 **contact**
 _Contact_
@@ -627,7 +627,7 @@ static delete(contact: Contact)
 
 出于性能考虑，最好批量更改通讯录。因此，你应将所有联系人及联系人群组的更新、插入和删除操作排队，尽可能形成大批量，然后在你希望将更改持久化到通讯录时调用 `Contact.persistChanges()`。
 
-### Parameters
+### 参数
 
 **contact**
 _Contact_
@@ -647,7 +647,7 @@ static persistChanges(): Promise
 
 出于性能考虑，最好批量更改通讯录。因此，你应将所有联系人及联系人群组的更新、插入和删除操作排队，尽可能形成大批量，然后在你希望将更改持久化到通讯录时调用 `Contact.persistChanges()`。
 
-### Return value
+### 返回值
 
 _Promise_
 更改持久化后完成的 Promise。Promise 不携带任何值。

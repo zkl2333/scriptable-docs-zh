@@ -87,13 +87,13 @@ supportsAvailability(availability: string): bool
 
 并非所有日历都支持所有这些可用性状态，有些日历可能根本不支持可用性。使用此函数检查日历是否支持特定的可用性状态。
 
-### Parameters
+### 参数
 
 **availability**
 _string_
 要检查的可用性状态。
 
-### Return value
+### 返回值
 
 _bool_
 如果日历支持该可用性状态则为 true，否则为 false。
@@ -134,7 +134,7 @@ static forReminders(): Promise<[Calendar]>
 
 一个日历只能存储提醒事项或事件。调用此函数获取所有可以存储提醒事项的日历。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供日历数组的 Promise。
@@ -151,7 +151,7 @@ static forEvents(): Promise<[Calendar]>
 
 一个日历只能存储提醒事项或事件。调用此函数获取所有可以存储事件的日历。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供日历数组的 Promise。
@@ -166,13 +166,13 @@ _Promise_
 static forRemindersByTitle(title: string): Promise<Calendar>
 ```
 
-### Parameters
+### 参数
 
 **title**
 _string_
 日历的标题。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供日历的 Promise。
@@ -187,13 +187,13 @@ _Promise_
 static forEventsByTitle(title: string): Promise<Calendar>
 ```
 
-### Parameters
+### 参数
 
 **title**
 _string_
 日历的标题。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供日历的 Promise。
@@ -210,7 +210,7 @@ static createForReminders(title: string): Promise<Calendar>
 
 这将在"提醒事项"应用中创建一个新的提醒列表。列表会自动保存，因此无需在创建列表后调用 `save()`。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供创建日历的 Promise。
@@ -227,7 +227,7 @@ static findOrCreateForReminders(title: string): Promise<Calendar>
 
 这将尝试查找指定名称的提醒事项日历。如果未找到日历，则会创建一个新日历，该日历将在"提醒事项"应用中显示为提醒列表。如果找到多个同名日历，将返回第一个。列表会自动保存，因此如果列表被创建，无需调用 `save()`。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供日历的 Promise。
@@ -244,7 +244,7 @@ static defaultForReminders(): Promise<Calendar>
 
 一个日历只能存储提醒事项或事件。调用此函数获取可以存储提醒事项的默认日历。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供日历的 Promise。
@@ -261,7 +261,7 @@ static defaultForEvents(): Promise<Calendar>
 
 一个日历只能存储提醒事项或事件。调用此函数获取可以存储事件的默认日历。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供日历的 Promise。
@@ -276,13 +276,13 @@ _Promise_
 static presentPicker(allowMultiple: bool): Promise<[Calendar]>
 ```
 
-### Parameters
+### 参数
 
 **allowMultiple**
 _bool_
 是否允许选择多个日历。默认为 false。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供日历数组的 Promise。

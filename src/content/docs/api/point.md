@@ -39,7 +39,7 @@ y: number
 new Point(x: number, y: number)
 ```
 
-### Parameters
+### 参数
 
 **x**
 _number_

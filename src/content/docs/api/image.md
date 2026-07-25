@@ -33,13 +33,13 @@ static fromFile(filePath: string): Image
 
 从指定的文件路径加载图像。如果无法读取图像，该函数将返回 null。
 
-### Parameters
+### 参数
 
 **filePath**
 _string_
 要从中读取图像的文件路径。
 
-### Return value
+### 返回值
 
 _Image_
 读取的图像；如果无法读取图像，则返回 null。
@@ -56,13 +56,13 @@ static fromData(data: Data): Image
 
 从原始数据加载图像。如果无法读取图像，该函数将返回 null。
 
-### Parameters
+### 参数
 
 **data**
 _Data_
 要从中读取图像的数据。
 
-### Return value
+### 返回值
 
 _Image_
 读取的图像；如果无法读取图像，则返回 null。

@@ -293,7 +293,7 @@ static setScreenBrightness(percentage: number)
 
 值的范围为 0 到 1。要获取屏幕亮度，请参阅 `screenBrightness()` 函数。
 
-### Parameters
+### 参数
 
 **percentage**
 _number_

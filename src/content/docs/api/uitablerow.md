@@ -107,7 +107,7 @@ addCell(cell: UITableCell)
 
 向行中添加一个单元格。请注意，单元格按添加到行中的顺序显示。
 
-### Parameters
+### 参数
 
 **cell**
 _UITableCell_
@@ -125,7 +125,7 @@ addText(title: string, subtitle: string): UITableCell
 
 构造一个包含指定字符串的新单元格并将其添加到行中。
 
-### Parameters
+### 参数
 
 **title**
 _string_
@@ -135,7 +135,7 @@ _string_
 _string_
 可选的显示在单元格标题下方的副标题。
 
-### Return value
+### 返回值
 
 _UITableCell_
 构造的单元格。
@@ -152,13 +152,13 @@ addImage(image: Image): UITableCell
 
 构造一个包含指定图像的新单元格并将其添加到行中。
 
-### Parameters
+### 参数
 
 **image**
 _Image_
 要在单元格中显示的图像。
 
-### Return value
+### 返回值
 
 _UITableCell_
 构造的单元格。
@@ -175,13 +175,13 @@ addImageAtURL(url: string): UITableCell
 
 构造一个加载指定 URL 处图像的新单元格并将其添加到行中。
 
-### Parameters
+### 参数
 
 **url**
 _string_
 图像的 URL。
 
-### Return value
+### 返回值
 
 _UITableCell_
 构造的单元格。
@@ -198,13 +198,13 @@ addButton(title: string): UITableCell
 
 构造一个包含按钮的新单元格。设置 `onTap` 属性以指定点击按钮时要执行的操作。
 
-### Parameters
+### 参数
 
 **title**
 _string_
 按钮的标题。
 
-### Return value
+### 返回值
 
 _UITableCell_
 构造的单元格。

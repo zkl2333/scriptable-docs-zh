@@ -79,7 +79,7 @@ alpha: number
 static black(): Color
 ```
 
-### Return value
+### 返回值
 
 _Color_
 黑色。
@@ -94,7 +94,7 @@ _Color_
 static darkGray(): Color
 ```
 
-### Return value
+### 返回值
 
 _Color_
 深灰色。
@@ -109,7 +109,7 @@ _Color_
 static lightGray(): Color
 ```
 
-### Return value
+### 返回值
 
 _Color_
 浅灰色。
@@ -124,7 +124,7 @@ _Color_
 static white(): Color
 ```
 
-### Return value
+### 返回值
 
 _Color_
 白色。
@@ -139,7 +139,7 @@ _Color_
 static gray(): Color
 ```
 
-### Return value
+### 返回值
 
 _Color_
 灰色。
@@ -154,7 +154,7 @@ _Color_
 static red(): Color
 ```
 
-### Return value
+### 返回值
 
 _Color_
 红色。
@@ -169,7 +169,7 @@ _Color_
 static green(): Color
 ```
 
-### Return value
+### 返回值
 
 _Color_
 绿色。
@@ -184,7 +184,7 @@ _Color_
 static blue(): Color
 ```
 
-### Return value
+### 返回值
 
 _Color_
 蓝色。
@@ -199,7 +199,7 @@ _Color_
 static cyan(): Color
 ```
 
-### Return value
+### 返回值
 
 _Color_
 青色。
@@ -214,7 +214,7 @@ _Color_
 static yellow(): Color
 ```
 
-### Return value
+### 返回值
 
 _Color_
 黄色。
@@ -229,7 +229,7 @@ _Color_
 static magenta(): Color
 ```
 
-### Return value
+### 返回值
 
 _Color_
 品红色。
@@ -244,7 +244,7 @@ _Color_
 static orange(): Color
 ```
 
-### Return value
+### 返回值
 
 _Color_
 橙色。
@@ -259,7 +259,7 @@ _Color_
 static purple(): Color
 ```
 
-### Return value
+### 返回值
 
 _Color_
 紫色。
@@ -274,7 +274,7 @@ _Color_
 static brown(): Color
 ```
 
-### Return value
+### 返回值
 
 _Color_
 棕色。
@@ -289,7 +289,7 @@ _Color_
 static clear(): Color
 ```
 
-### Return value
+### 返回值
 
 _Color_
 透明色。
@@ -306,7 +306,7 @@ new Color(hex: string, alpha: number)
 
 使用十六进制值和可选的 alpha 值构造新颜色。十六进制值可以指定 alpha 值，但如果提供了 alpha 值参数，该值将被忽略。有效的十六进制值示例：#ff0000、#00ff0080、#00f 和 #ff。井号是可选的。
 
-### Parameters
+### 参数
 
 **hex**
 _string_
@@ -330,7 +330,7 @@ static dynamic(lightColor: Color, darkColor: Color): Color
 
 动态颜色在与 `DrawContext` 一起使用时不被支持。
 
-### Parameters
+### 参数
 
 **lightColor**
 _Color_
@@ -340,7 +340,7 @@ _Color_
 _Color_
 在深色外观下使用的颜色。
 
-### Return value
+### 返回值
 
 _Color_
 动态颜色。

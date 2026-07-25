@@ -21,7 +21,7 @@ static string(): string
 
 用于获取 UUID 的字符串值。
 
-### Return value
+### 返回值
 
 _string_
 字符串值。

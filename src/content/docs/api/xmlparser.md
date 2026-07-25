@@ -103,7 +103,7 @@ new XMLParser(string: string)
 
 构造一个事件驱动的 XML 解析器。它本身不做任何解析，因此在开始解析之前必须设置回调函数。
 
-### Parameters
+### 参数
 
 **string**
 _string_
@@ -121,7 +121,7 @@ parse(): bool
 
 在调用此函数之前，你应确保解析器已正确配置，即必要的回调函数应已设置。
 
-### Return value
+### 返回值
 
 _bool_
 是否成功开始解析。

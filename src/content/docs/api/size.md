@@ -39,7 +39,7 @@ height: number
 new Size(width: number, height: number)
 ```
 
-### Parameters
+### 参数
 
 **width**
 _number_

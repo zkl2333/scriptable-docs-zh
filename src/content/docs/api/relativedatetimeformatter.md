@@ -45,7 +45,7 @@ string(date: Date, referenceDate: Date): string
 
 创建两个日期之间时间量的本地化文本表示。如果两个日期相同，函数将返回"now"。如果参考日期是昨天，函数将返回"yesterday"。其他示例包括"in 10 seconds"、"2 hours ago"、"last week"和"next year"。
 
-### Parameters
+### 参数
 
 **date**
 _Date_
@@ -55,7 +55,7 @@ _Date_
 _Date_
 `date` 相对于的参考日期。
 
-### Return value
+### 返回值
 
 _string_
 两个日期之间时间量的文本表示。

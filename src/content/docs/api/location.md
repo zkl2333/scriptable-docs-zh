@@ -21,7 +21,7 @@ static current(): Promise<{string: number}>
 
 你的位置通过 GPS、WiFi 和蜂窝网络硬件获取。Promise 携带的对象包含纬度、经度和海拔高度，以及以米为单位的水平和垂直精度。
 
-### Return value
+### 返回值
 
 _Promise_
 提供包含位置信息的对象的 Promise。
@@ -90,7 +90,7 @@ static reverseGeocode(latitude: number, longitude: number, locale: string): [{st
 
 反向地理编码请求获取有关当前位置的信息。数据由 Apple 的地理编码服务提供。
 
-### Parameters
+### 参数
 
 **latitude**
 _number_
@@ -104,7 +104,7 @@ _number_
 _string_
 可选。获取信息时使用的首选语言环境。如果为 null，则使用设备的默认语言环境。
 
-### Return value
+### 返回值
 
 _[{string: any}]_
 解析后携带有关地址的所有可用信息的数组。

@@ -21,7 +21,7 @@ static fromLibrary(): Promise<Image>
 
 使用此方法从照片库中选择图像。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供所选图像的 Promise。
@@ -38,7 +38,7 @@ static fromCamera(): Promise<Image>
 
 使用此方法使用摄像头拍摄新图像。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供拍摄图像的 Promise。
@@ -55,7 +55,7 @@ static latestPhoto(): Promise<Image>
 
 从照片库中读取最新的照片。如果没有可用照片，Promise 将被拒绝。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供照片的 Promise。
@@ -72,13 +72,13 @@ static latestPhotos(count: number): Promise<[Image]>
 
 从照片库中读取最新的多张照片。如果没有可用照片，Promise 将被拒绝。
 
-### Parameters
+### 参数
 
 **count**
 _number_
 要获取的照片数量。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供照片数组的 Promise。
@@ -95,7 +95,7 @@ static latestScreenshot(): Promise<Image>
 
 从照片库中读取最新的屏幕截图。如果没有可用屏幕截图，Promise 将被拒绝。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供屏幕截图的 Promise。
@@ -112,13 +112,13 @@ static latestScreenshots(count: number): Promise<[Image]>
 
 从照片库中读取最新的多张屏幕截图。如果没有可用屏幕截图，Promise 将被拒绝。
 
-### Parameters
+### 参数
 
 **count**
 _number_
 要获取的屏幕截图数量。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供屏幕截图数组的 Promise。
@@ -147,7 +147,7 @@ static removeLatestPhotos(count: number)
 
 在移除照片之前，会显示一个警告提示你确认移除。
 
-### Parameters
+### 参数
 
 **count**
 _number_
@@ -177,7 +177,7 @@ static removeLatestScreenshots(count: number)
 
 在移除屏幕截图之前，会显示一个警告提示你确认移除。
 
-### Parameters
+### 参数
 
 **count**
 _number_
@@ -195,7 +195,7 @@ static save(image: Image)
 
 将图像保存到照片库。
 
-### Parameters
+### 参数
 
 **image**
 _Image_

@@ -12,7 +12,9 @@ import config from 'virtual:starlight/user-config';
 const shouldRenderSearch =
   config.pagefind || config.components.Search !== '@astrojs/starlight/components/Search.astro';
 
-const base = import.meta.env.BASE_URL;
+const base = import.meta.env.BASE_URL.endsWith('/')
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
 const path = Astro.url.pathname;
 // 站点仅 root(中文) + en 两个语言版本，按 URL 前缀判断更可靠
 const isZh = !path.startsWith(`${base}en/`);

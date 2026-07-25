@@ -51,7 +51,7 @@ addAction(title: string)
 
 向警告框中添加一个操作按钮。要检查是否选择了某个操作，应使用 presentAlert() 和 presentSheet() 返回的 Promise 解析时提供的第一个参数。
 
-### Parameters
+### 参数
 
 **title**
 _string_
@@ -69,7 +69,7 @@ addDestructiveAction(title: string)
 
 破坏性操作的标题具有红色文本颜色，表示该操作可能会修改或删除数据。
 
-### Parameters
+### 参数
 
 **title**
 _string_
@@ -89,7 +89,7 @@ addCancelAction(title: string)
 
 一个警告框只能包含一个取消操作。尝试添加更多取消操作将移除之前添加的任何取消操作。
 
-### Parameters
+### 参数
 
 **title**
 _string_
@@ -109,7 +109,7 @@ addTextField(placeholder: string, text: string): TextField
 
 使用表单呈现时不支持文本字段。
 
-### Parameters
+### 参数
 
 **placeholder**
 _string_
@@ -119,7 +119,7 @@ _string_
 _string_
 可选的文本字段默认值。
 
-### Return value
+### 返回值
 
 _TextField_
 添加到警告框的文本字段。
@@ -136,7 +136,7 @@ addSecureTextField(placeholder: string, text: string): TextField
 
 向警告框控制器添加一个安全文本字段，提示用户输入。输入到安全文本字段中的值将被隐藏为圆点。使用 textFieldValue() 并提供文本字段的索引来检索文本字段的值。文本字段的索引按添加到警告框的顺序分配，从 0 开始。
 
-### Parameters
+### 参数
 
 **placeholder**
 _string_
@@ -146,7 +146,7 @@ _string_
 _string_
 可选的文本字段默认值。
 
-### Return value
+### 返回值
 
 _TextField_
 添加到警告框的文本字段。
@@ -163,13 +163,13 @@ textFieldValue(index: number): string
 
 检索使用 addTextField() 或 addSecureTextField() 添加的文本字段的值。文本字段的索引按添加到警告框的顺序分配，从 0 开始。
 
-### Parameters
+### 参数
 
 **index**
 _number_
 要检索其值的文本字段索引。
 
-### Return value
+### 返回值
 
 _string_
 指定索引处文本字段的值。
@@ -186,7 +186,7 @@ present(): Promise<number>
 
 这是 presentAlert() 的简写。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时携带所选操作索引的 Promise。
@@ -201,7 +201,7 @@ _Promise_
 presentAlert(): Promise<number>
 ```
 
-### Return value
+### 返回值
 
 _Promise_
 完成时携带所选操作索引的 Promise。
@@ -216,7 +216,7 @@ _Promise_
 presentSheet(): Promise<number>
 ```
 
-### Return value
+### 返回值
 
 _Promise_
 完成时携带所选操作索引的 Promise。

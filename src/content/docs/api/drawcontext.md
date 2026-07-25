@@ -71,7 +71,7 @@ getImage(): Image
 
 调用此方法以获取你已绘制到上下文中的图像。
 
-### Return value
+### 返回值
 
 _Image_
 绘制到上下文中的图像。
@@ -88,7 +88,7 @@ drawImageInRect(image: Image, rect: Rect)
 
 在矩形中绘制图像。图像将被缩放以适应矩形。
 
-### Parameters
+### 参数
 
 **image**
 _Image_
@@ -110,7 +110,7 @@ drawImageAtPoint(image: Image, point: Point)
 
 在指定点绘制图像。图像的左上角将绘制在指定点处。
 
-### Parameters
+### 参数
 
 **image**
 _Image_
@@ -132,7 +132,7 @@ setFillColor(color: Color)
 
 设置执行填充操作时要使用的填充颜色。之后执行的任何填充操作都将使用指定颜色填充，直到再次调用 setFillColor。
 
-### Parameters
+### 参数
 
 **color**
 _Color_
@@ -150,7 +150,7 @@ setStrokeColor(color: Color)
 
 设置执行描边操作时要使用的描边颜色。之后执行的任何描边操作都将使用指定颜色描边，直到再次调用 setStrokeColor。
 
-### Parameters
+### 参数
 
 **color**
 _Color_
@@ -168,7 +168,7 @@ setLineWidth(width: number)
 
 设置执行描边操作时要使用的线条宽度。
 
-### Parameters
+### 参数
 
 **width**
 _number_
@@ -186,7 +186,7 @@ fill(rect: Rect)
 
 使用调用 setFillColor 时设置的颜色填充矩形。
 
-### Parameters
+### 参数
 
 **rect**
 _Rect_
@@ -204,7 +204,7 @@ fillRect(rect: Rect)
 
 使用调用 setFillColor 时设置的颜色填充矩形。
 
-### Parameters
+### 参数
 
 **rect**
 _Rect_
@@ -222,7 +222,7 @@ fillEllipse(rect: Rect)
 
 使用调用 setFillColor 时设置的颜色填充适合指定矩形的椭圆。
 
-### Parameters
+### 参数
 
 **rect**
 _Rect_
@@ -240,7 +240,7 @@ stroke(rect: Rect)
 
 使用调用 setStrokeColor 时设置的颜色围绕矩形绘制一条线。线条将具有调用 setLineWidth 时设置的宽度。
 
-### Parameters
+### 参数
 
 **rect**
 _Rect_
@@ -258,7 +258,7 @@ strokeRect(rect: Rect)
 
 使用调用 setStrokeColor 时设置的颜色围绕矩形绘制一条线。线条将具有调用 setLineWidth 时设置的宽度。
 
-### Parameters
+### 参数
 
 **rect**
 _Rect_
@@ -276,7 +276,7 @@ strokeEllipse(rect: Rect)
 
 围绕适合指定矩形的椭圆绘制一条线。线条将具有调用 setStrokeColor 时设置的颜色和调用 setLineWidth 时设置的宽度。
 
-### Parameters
+### 参数
 
 **rect**
 _Rect_
@@ -294,7 +294,7 @@ addPath(path: Path)
 
 向上下文中添加路径后，可以通过调用 strokePath 和 fillPath 对路径进行描边或填充。请注意，只有最近添加的路径会受到 strokePath 和 fillPath 调用的影响。
 
-### Parameters
+### 参数
 
 **path**
 _Path_
@@ -336,7 +336,7 @@ drawText(text: string, pos: Point)
 
 调用此方法将文本字符串绘制到上下文中。文本的左上角将绘制在指定位置。
 
-### Parameters
+### 参数
 
 **text**
 _string_
@@ -358,7 +358,7 @@ drawTextInRect(text: string, rect: Rect)
 
 调用此方法在矩形中绘制文本字符串。在绘制文本之前，通过调用 setTextAlignedLeft、setTextAlignedCenter 或 setTextAlignedRight 来指定文本在矩形内的对齐方式。
 
-### Parameters
+### 参数
 
 **text**
 _string_
@@ -382,7 +382,7 @@ setFontSize(size: number)
 
 设置在上下文中绘制文本时使用的字体大小。
 
-### Parameters
+### 参数
 
 **size**
 _number_
@@ -400,7 +400,7 @@ setFont(font: Font)
 
 设置在上下文中绘制文本时使用的字体。
 
-### Parameters
+### 参数
 
 **font**
 _Font_
@@ -418,7 +418,7 @@ setTextColor(color: Color)
 
 设置在上下文中绘制文本字符串时使用的文本颜色。
 
-### Parameters
+### 参数
 
 **color**
 _Color_

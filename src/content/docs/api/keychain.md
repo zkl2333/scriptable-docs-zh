@@ -21,13 +21,13 @@ static contains(key: string): bool
 
 检查钥匙串中是否包含指定的键。
 
-### Parameters
+### 参数
 
 **key**
 _string_
 要在钥匙串中查找的键。
 
-### Return value
+### 返回值
 
 _bool_
 如果键存在于钥匙串中则为 true，否则为 false。
@@ -46,7 +46,7 @@ static set(key: string, value: string)
 
 值安全地存储在加密数据库中。
 
-### Parameters
+### 参数
 
 **key**
 _string_
@@ -68,13 +68,13 @@ static get(key: string): string
 
 读取指定键的值。如果键不存在，该方法将抛出错误。使用 `contains` 方法检查钥匙串中是否存在键。
 
-### Parameters
+### 参数
 
 **key**
 _string_
 要读取值的键。
 
-### Return value
+### 返回值
 
 _string_
 分配给指定键的值。
@@ -89,7 +89,7 @@ _string_
 static remove(key: string)
 ```
 
-### Parameters
+### 参数
 
 **key**
 _string_

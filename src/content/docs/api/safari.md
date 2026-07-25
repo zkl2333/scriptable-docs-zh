@@ -21,7 +21,7 @@ static openInApp(url: string, fullscreen: bool): Promise
 
 在不离开应用的情况下呈现网站。
 
-### Parameters
+### 参数
 
 **url**
 _string_
@@ -43,7 +43,7 @@ static open(url: string)
 
 在 Safari 应用中呈现网站，因此会离开当前应用。
 
-### Parameters
+### 参数
 
 **url**
 _string_

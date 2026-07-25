@@ -123,7 +123,7 @@ addText(text: string): WidgetText
 
 向堆栈中添加一个文本元素。使用返回元素上的属性来设置文本样式。
 
-### Return value
+### 返回值
 
 _WidgetText_
 文本元素。
@@ -140,7 +140,7 @@ addDate(date: Date): WidgetDate
 
 向组件中添加一个日期元素。使用返回元素上的属性来设置日期样式。
 
-### Return value
+### 返回值
 
 _WidgetDate_
 日期元素。
@@ -157,7 +157,7 @@ addImage(image: Image): WidgetImage
 
 向堆栈中添加一个图片元素。使用返回元素上的属性来设置图片样式。
 
-### Return value
+### 返回值
 
 _WidgetImage_
 图片元素。
@@ -174,13 +174,13 @@ addSpacer(length: number): WidgetSpacer
 
 向堆栈中添加一个间隔。可用于在堆栈中水平偏移内容。
 
-### Parameters
+### 参数
 
 **length**
 _number_
 间隔的长度。传递 null 可创建具有弹性长度的间隔。
 
-### Return value
+### 返回值
 
 _WidgetSpacer_
 间隔元素。
@@ -197,7 +197,7 @@ addStack(): WidgetStack
 
 向组件中添加一个堆栈。堆栈默认水平排列元素。
 
-### Return value
+### 返回值
 
 _WidgetStack_
 堆栈元素。
@@ -214,7 +214,7 @@ setPadding(top: number, leading: number, bottom: number, trailing: number)
 
 设置堆栈各边的内边距。
 
-### Parameters
+### 参数
 
 **top**
 _number_

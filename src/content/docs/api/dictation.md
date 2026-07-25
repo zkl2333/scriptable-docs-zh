@@ -21,13 +21,13 @@ static start(locale: string): Promise<string>
 
 呈现一个显示听写字符串的界面。听写完文本后按"完成"。
 
-### Parameters
+### 参数
 
 **locale**
 _string_
 可选的字符串标识符，指定听写的语言。例如 "en" 表示英语，"it" 表示意大利语，"da" 表示丹麦语。默认为设备的语言环境。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供听写文本的 Promise。

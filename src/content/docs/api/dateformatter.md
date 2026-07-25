@@ -137,13 +137,13 @@ new DateFormatter()
 string(date: Date): string
 ```
 
-### Parameters
+### 参数
 
 **date**
 _Date_
 要转换为字符串的日期。
 
-### Return value
+### 返回值
 
 _string_
 日期的文本表示。
@@ -160,13 +160,13 @@ date(str: string): Date
 
 使用日期格式化器的配置将字符串解析为日期。如果字符串无法使用日期格式化器的配置解析，该函数将返回 null。
 
-### Parameters
+### 参数
 
 **str**
 _string_
 要解析为日期的字符串。
 
-### Return value
+### 返回值
 
 _Date_
 字符串的日期表示，如果字符串无法解析则返回 null。

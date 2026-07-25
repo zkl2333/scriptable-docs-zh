@@ -47,7 +47,7 @@ static allParameters(): {string: string}
 
 获取通过调用其 URL scheme 运行此脚本时在 URL 中传递的所有查询参数。
 
-### Return value
+### 返回值
 
 _{string: string}_
 所有查询参数。
@@ -66,13 +66,13 @@ static parameter(name: string): string
 
 获取通过调用其 URL scheme 运行此脚本时在 URL 中传递的查询参数的值。
 
-### Parameters
+### 参数
 
 **name**
 _string_
 要获取其值的查询参数名称。
 
-### Return value
+### 返回值
 
 _string_
 查询参数的值。
@@ -89,7 +89,7 @@ static forOpeningScript(): string
 
 获取用于打开当前脚本的 URL。当从另一个应用（例如 Safari）向返回的 URL 发出请求时，脚本将被打开。
 
-### Return value
+### 返回值
 
 _string_
 用于打开脚本的 URL。
@@ -106,7 +106,7 @@ static forOpeningScriptSettings(): string
 
 获取用于打开当前脚本设置的 URL。当从另一个应用（例如 Safari）向返回的 URL 发出请求时，当前脚本的设置将被打开。
 
-### Return value
+### 返回值
 
 _string_
 用于打开脚本设置的 URL。
@@ -125,7 +125,7 @@ static forRunningScript(): string
 
 使用 `args.queryParameters` 获取查询参数。
 
-### Return value
+### 返回值
 
 _string_
 用于运行脚本的 URL。

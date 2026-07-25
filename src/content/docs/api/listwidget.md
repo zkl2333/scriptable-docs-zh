@@ -123,7 +123,7 @@ addText(text: string): WidgetText
 
 向组件中添加一个文本元素。使用返回元素上的属性来设置文本样式。
 
-### Return value
+### 返回值
 
 _WidgetText_
 文本元素。
@@ -140,7 +140,7 @@ addDate(date: Date): WidgetDate
 
 向组件中添加一个日期元素。使用返回元素上的属性来设置日期样式。
 
-### Return value
+### 返回值
 
 _WidgetDate_
 日期元素。
@@ -157,7 +157,7 @@ addImage(image: Image): WidgetImage
 
 向组件中添加一个图片元素。使用返回元素上的属性来设置图片样式。
 
-### Return value
+### 返回值
 
 _WidgetImage_
 图片元素。
@@ -174,13 +174,13 @@ addSpacer(length: number): WidgetSpacer
 
 向组件中添加一个间隔。可用于在组件中垂直偏移内容。
 
-### Parameters
+### 参数
 
 **length**
 _number_
 间隔的长度。传递 null 可创建具有弹性长度的间隔。
 
-### Return value
+### 返回值
 
 _WidgetSpacer_
 间隔元素。
@@ -197,7 +197,7 @@ addStack(): WidgetStack
 
 向组件中添加一个堆栈。堆栈默认水平排列元素。
 
-### Return value
+### 返回值
 
 _WidgetStack_
 堆栈元素。
@@ -214,7 +214,7 @@ setPadding(top: number, leading: number, bottom: number, trailing: number)
 
 设置组件各边的内边距。
 
-### Parameters
+### 参数
 
 **top**
 _number_
@@ -258,7 +258,7 @@ presentSmall(): Promise
 
 主屏幕上的组件会定期更新，因此在开发组件时，你可能希望在应用中预览它。
 
-### Return value
+### 返回值
 
 _Promise_
 预览关闭后变为已完成状态的 Promise。
@@ -277,7 +277,7 @@ presentMedium(): Promise
 
 主屏幕上的组件会定期更新，因此在开发组件时，你可能希望在应用中预览它。
 
-### Return value
+### 返回值
 
 _Promise_
 预览关闭后变为已完成状态的 Promise。
@@ -296,7 +296,7 @@ presentLarge(): Promise
 
 主屏幕上的组件会定期更新，因此在开发组件时，你可能希望在应用中预览它。
 
-### Return value
+### 返回值
 
 _Promise_
 预览关闭后变为已完成状态的 Promise。
@@ -317,7 +317,7 @@ presentExtraLarge(): Promise
 
 超大尺寸组件适用于运行 iOS 15 及以上版本的 iPad。
 
-### Return value
+### 返回值
 
 _Promise_
 预览关闭后变为已完成状态的 Promise。
@@ -340,7 +340,7 @@ presentAccessoryInline(): Promise
 
 锁屏单行组件适用于运行 iOS 16 及以上版本的 iPhone，可以显示一个图片和一个文本。任何额外的元素在展示时将被过滤掉。
 
-### Return value
+### 返回值
 
 _Promise_
 预览关闭后变为已完成状态的 Promise。
@@ -363,7 +363,7 @@ presentAccessoryCircular(): Promise
 
 锁屏圆形组件适用于运行 iOS 16 及以上版本的 iPhone。
 
-### Return value
+### 返回值
 
 _Promise_
 预览关闭后变为已完成状态的 Promise。
@@ -386,7 +386,7 @@ presentAccessoryRectangular(): Promise
 
 锁屏矩形组件适用于运行 iOS 16 及以上版本的 iPhone。
 
-### Return value
+### 返回值
 
 _Promise_
 预览关闭后变为已完成状态的 Promise。

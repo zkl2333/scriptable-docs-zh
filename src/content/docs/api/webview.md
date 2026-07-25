@@ -47,7 +47,7 @@ new WebView()
 static loadHTML(html: string, baseURL: string, preferredSize: Size, fullscreen: bool): Promise
 ```
 
-### Parameters
+### 参数
 
 **html**
 _string_
@@ -65,7 +65,7 @@ _Size_
 _bool_
 可选。设置为 true 以全屏呈现 Web 视图。仅在应用内使用时有效。默认为 false。
 
-### Return value
+### 返回值
 
 _Promise_
 不携带任何值的 Promise。Web 视图关闭后，Promise 将完成。
@@ -88,7 +88,7 @@ static loadFile(fileURL: string, preferredSize: Size, fullscreen: bool): Promise
 
 如果你在内存受限的环境（例如 Siri 快捷指令）中显示大图像，应使用 WebView 桥接而不是 QuickLook 桥接。技术原因是 Siri 快捷指令和其他应用扩展进程的内存非常有限，加载非常大的图像将导致应用扩展被终止。然而，Web 视图将在不同的进程中运行，这意味着它不受相同内存限制的影响。
 
-### Parameters
+### 参数
 
 **fileURL**
 _string_
@@ -102,7 +102,7 @@ _Size_
 _bool_
 可选。设置为 true 以全屏呈现 Web 视图。仅在应用内使用时有效。默认为 false。
 
-### Return value
+### 返回值
 
 _Promise_
 不携带任何值的 Promise。Web 视图关闭后，Promise 将完成。
@@ -119,7 +119,7 @@ static loadURL(url: string, preferredSize: Size, fullscreen: bool): Promise
 
 可选的 `preferredSize` 参数会被忽略，除非脚本在 Siri 快捷指令中运行。
 
-### Parameters
+### 参数
 
 **url**
 _string_
@@ -133,7 +133,7 @@ _Size_
 _bool_
 可选。设置为 true 以全屏呈现 Web 视图。仅在应用内使用时有效。默认为 false。
 
-### Return value
+### 返回值
 
 _Promise_
 不携带任何值的 Promise。Web 视图关闭后，Promise 将完成。
@@ -150,13 +150,13 @@ loadURL(url: string): Promise
 
 在 Web 视图中加载 URL。返回的 Promise 将在 Web 视图完成加载后完成。
 
-### Parameters
+### 参数
 
 **url**
 _string_
 要加载到 Web 视图中的 URL。
 
-### Return value
+### 返回值
 
 _Promise_
 不携带任何值的 Promise。Web 视图完成加载后，Promise 将完成。
@@ -173,13 +173,13 @@ loadRequest(request: Request): Promise
 
 将请求加载到 Web 视图中时，请求的 HTTP 方法、正文和标头将被遵循。请求的 onRedirect 函数不会被调用。
 
-### Parameters
+### 参数
 
 **request**
 _Request_
 要加载到 Web 视图中的请求。
 
-### Return value
+### 返回值
 
 _Promise_
 不携带任何值的 Promise。Web 视图完成加载后，Promise 将完成。
@@ -196,7 +196,7 @@ loadHTML(html: string, baseURL: string): Promise
 
 将 HTML 加载到 Web 视图中。返回的 Promise 将在 Web 视图完成加载后完成。
 
-### Parameters
+### 参数
 
 **html**
 _string_
@@ -206,7 +206,7 @@ _string_
 _string_
 可选。用于解析 HTML 中相对 URL 的基础 URL。
 
-### Return value
+### 返回值
 
 _Promise_
 不携带任何值的 Promise。Web 视图完成加载后，Promise 将完成。
@@ -225,13 +225,13 @@ loadFile(fileURL: string): Promise
 
 提供的 HTML 文件可以引用与 HTML 文件位于同一目录中的文件和嵌套目录。
 
-### Parameters
+### 参数
 
 **fileURL**
 _string_
 要加载和渲染的文件的 URL。
 
-### Return value
+### 返回值
 
 _Promise_
 不携带任何值的 Promise。Web 视图完成加载后，Promise 将完成。
@@ -254,7 +254,7 @@ evaluateJavaScript(javaScript: string, useCallback: bool): Promise<any>
 
 日志可从执行的 JavaScript 中使用，即传递给全局可用的 `log` 和 `logError` 函数的消息将显示在日志中。
 
-### Parameters
+### 参数
 
 **javaScript**
 _string_
@@ -264,7 +264,7 @@ _string_
 _bool_
 可选。如果为 true，Web 视图将等待 Web 视图的全局可用 completion 函数被调用后才终止。默认为 false。
 
-### Return value
+### 返回值
 
 _Promise_
 携带执行 JavaScript 结果的 Promise。
@@ -279,7 +279,7 @@ _Promise_
 getHTML(): Promise<any>
 ```
 
-### Return value
+### 返回值
 
 _Promise_
 携带已加载网站 HTML 的 Promise。
@@ -296,13 +296,13 @@ present(fullscreen: bool): Promise
 
 Web 视图以已加载到其中的内容呈现。
 
-### Parameters
+### 参数
 
 **fullscreen**
 _bool_
 设置为 true 以全屏呈现 Web 视图。默认为 false。
 
-### Return value
+### 返回值
 
 _Promise_
 呈现的 Web 视图关闭后变为已完成状态的 Promise。Promise 不携带任何值。
@@ -322,7 +322,7 @@ waitForLoad(): Promise<any>
 
 通常，此方法应仅在从 `evaluateJavaScript` 导致加载新页面时使用。在其他情况下，例如使用 `loadURL` 加载 URL 时，返回的 Promise 将在页面加载完成后变为已完成状态。
 
-### Return value
+### 返回值
 
 _Promise_
 Web 视图完成当前活动加载后变为已完成状态的 Promise。

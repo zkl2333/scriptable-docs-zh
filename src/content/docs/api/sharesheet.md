@@ -21,13 +21,13 @@ static present(activityItems: [any]): Promise<{string: any}>
 
 呈现一个共享表单，其中包含要共享的项目数组。呈现的表单中包含的活动将根据项目类型而有所不同。
 
-### Parameters
+### 参数
 
 **activityItems**
 _[any]_
 要对其执行活动的项目。
 
-### Return value
+### 返回值
 
 _Promise_
 携带一个值（指示执行了哪个活动，如果有的话）的 Promise。Promise 在表单关闭后完成。

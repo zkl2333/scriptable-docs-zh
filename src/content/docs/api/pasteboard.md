@@ -19,7 +19,7 @@ translationStatus: draft
 static copy(string: string)
 ```
 
-### Parameters
+### 参数
 
 **string**
 _string_
@@ -35,7 +35,7 @@ _string_
 static paste(): string
 ```
 
-### Return value
+### 返回值
 
 _string_
 剪贴板中的字符串，如果剪贴板中没有字符串则返回 null。
@@ -50,7 +50,7 @@ _string_
 static copyString(string: string)
 ```
 
-### Parameters
+### 参数
 
 **string**
 _string_
@@ -66,7 +66,7 @@ _string_
 static pasteString(): string
 ```
 
-### Return value
+### 返回值
 
 _string_
 剪贴板中的字符串，如果剪贴板中没有字符串则返回 null。
@@ -81,7 +81,7 @@ _string_
 static copyImage(image: Image)
 ```
 
-### Parameters
+### 参数
 
 **image**
 _Image_
@@ -97,7 +97,7 @@ _Image_
 static pasteImage(): Image
 ```
 
-### Return value
+### 返回值
 
 _Image_
 剪贴板中的图像，如果剪贴板中没有图像则返回 null。

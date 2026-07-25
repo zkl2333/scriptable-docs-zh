@@ -33,7 +33,7 @@ move(point: Point)
 
 移动到指定点，不在当前点和新点之间绘制线条。
 
-### Parameters
+### 参数
 
 **point**
 _Point_
@@ -51,7 +51,7 @@ addLine(point: Point)
 
 从当前点（例如使用 move 方法设置的点）到新点添加一条线。
 
-### Parameters
+### 参数
 
 **point**
 _Point_
@@ -69,7 +69,7 @@ addRect(rect: Rect)
 
 这是一个便捷函数，用于向路径中添加一个矩形，从左下角开始，逆时针绘制线条直到矩形闭合。
 
-### Parameters
+### 参数
 
 **rect**
 _Rect_
@@ -87,7 +87,7 @@ addEllipse(rect: Rect)
 
 将包含在提供的矩形内的椭圆添加到路径中。
 
-### Parameters
+### 参数
 
 **rect**
 _Rect_
@@ -105,7 +105,7 @@ addRoundedRect(rect: Rect, cornerWidth: number, cornerHeight: number)
 
 向路径中添加一个圆角矩形。cornerWidth 指定圆角的水平尺寸，cornerHeight 指定圆角的垂直尺寸。
 
-### Parameters
+### 参数
 
 **rect**
 _Rect_
@@ -131,7 +131,7 @@ addCurve(point: Point, control1: Point, control2: Point)
 
 使用指定的终点和控制点向路径中添加一条三次贝塞尔曲线。
 
-### Parameters
+### 参数
 
 **point**
 _Point_
@@ -157,7 +157,7 @@ addQuadCurve(point: Point, control: Point)
 
 使用指定的控制点向指定终点添加一条二次贝塞尔曲线。
 
-### Parameters
+### 参数
 
 **point**
 _Point_
@@ -179,7 +179,7 @@ addLines(points: [Point])
 
 在点数组之间添加直线。调用此方法等效于使用点数组中的第一个点调用 move 函数，然后对数组中的后续点调用 addLine。
 
-### Parameters
+### 参数
 
 **points**
 _[Point]_
@@ -197,7 +197,7 @@ addRects(rects: [Rect])
 
 调用此方法等效于重复调用 addRect。
 
-### Parameters
+### 参数
 
 **rects**
 _[Rect]_

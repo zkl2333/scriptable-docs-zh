@@ -57,7 +57,7 @@ schedule(callback: fn())
 
 使用其配置安排计时器。当计时器触发时，调用提供的函数。要阻止计时器触发，请调用 `invalidate()` 函数。
 
-### Parameters
+### 参数
 
 **callback**
 _fn()_
@@ -87,7 +87,7 @@ static schedule(timeInterval: number, repeats: bool, callback: fn()): Timer
 
 这是创建新计时器的便捷函数。创建的计时器会立即被安排，并将在指定的时间间隔后触发。
 
-### Parameters
+### 参数
 
 **timeInterval**
 _number_
@@ -101,7 +101,7 @@ _bool_
 _fn()_
 计时器触发时要调用的回调。
 
-### Return value
+### 返回值
 
 _Timer_
 构造的计时器。

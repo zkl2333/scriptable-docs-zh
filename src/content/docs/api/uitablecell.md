@@ -107,7 +107,7 @@ static text(title: string, subtitle: string): UITableCell
 
 构造一个包含文本的新单元格。
 
-### Parameters
+### 参数
 
 **title**
 _string_
@@ -117,7 +117,7 @@ _string_
 _string_
 可选的显示在标题下方的副标题。
 
-### Return value
+### 返回值
 
 _UITableCell_
 构造的单元格。
@@ -134,13 +134,13 @@ static image(image: Image): UITableCell
 
 构造一个包含图像的新单元格。
 
-### Parameters
+### 参数
 
 **image**
 _Image_
 要在单元格中显示的图像。
 
-### Return value
+### 返回值
 
 _UITableCell_
 构造的单元格。
@@ -157,13 +157,13 @@ static imageAtURL(url: string): UITableCell
 
 构造一个加载指定 URL 处图像的新单元格。
 
-### Parameters
+### 参数
 
 **url**
 _string_
 图像的 URL。
 
-### Return value
+### 返回值
 
 _UITableCell_
 构造的单元格。
@@ -180,13 +180,13 @@ static button(title: string): UITableCell
 
 构造一个包含按钮的新单元格。设置 `onTap` 属性以指定点击按钮时要执行的操作。
 
-### Parameters
+### 参数
 
 **title**
 _string_
 按钮的标题。
 
-### Return value
+### 返回值
 
 _UITableCell_
 构造的单元格。

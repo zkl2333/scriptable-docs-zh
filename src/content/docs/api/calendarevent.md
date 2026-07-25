@@ -175,7 +175,7 @@ addRecurrenceRule(recurrenceRule: RecurrenceRule)
 
 重复规则指定事件或提醒事项应何时重复。有关创建规则的更多信息，请参阅 RecurrenceRule 文档。
 
-### Parameters
+### 参数
 
 **recurrenceRule**
 _RecurrenceRule_
@@ -225,7 +225,7 @@ presentEdit(): Promise<CalendarEvent>
 
 显示的视图支持编辑事件的各种属性，包括标题、地点、日期、重复规则和提醒。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供更新后事件的 Promise。
@@ -242,7 +242,7 @@ static presentCreate(): Promise<CalendarEvent>
 
 显示的视图支持编辑事件的各种属性，包括标题、地点、日期、重复规则和提醒。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供创建事件的 Promise。
@@ -257,13 +257,13 @@ _Promise_
 static today(calendars: [Calendar]): Promise<[CalendarEvent]>
 ```
 
-### Parameters
+### 参数
 
 **calendars**
 _[Calendar]_
 要获取事件的日历。默认为所有日历。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供事件数组的 Promise。
@@ -278,13 +278,13 @@ _Promise_
 static tomorrow(calendars: [Calendar]): Promise<[CalendarEvent]>
 ```
 
-### Parameters
+### 参数
 
 **calendars**
 _[Calendar]_
 要获取事件的日历。默认为所有日历。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供事件数组的 Promise。
@@ -299,13 +299,13 @@ _Promise_
 static yesterday(calendars: [Calendar]): Promise<[CalendarEvent]>
 ```
 
-### Parameters
+### 参数
 
 **calendars**
 _[Calendar]_
 要获取事件的日历。默认为所有日历。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供事件数组的 Promise。
@@ -320,13 +320,13 @@ _Promise_
 static thisWeek(calendars: [Calendar]): Promise<[CalendarEvent]>
 ```
 
-### Parameters
+### 参数
 
 **calendars**
 _[Calendar]_
 要获取事件的日历。默认为所有日历。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供事件数组的 Promise。
@@ -341,13 +341,13 @@ _Promise_
 static nextWeek(calendars: [Calendar]): Promise<[CalendarEvent]>
 ```
 
-### Parameters
+### 参数
 
 **calendars**
 _[Calendar]_
 要获取事件的日历。默认为所有日历。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供事件数组的 Promise。
@@ -362,13 +362,13 @@ _Promise_
 static lastWeek(calendars: [Calendar]): Promise<[CalendarEvent]>
 ```
 
-### Parameters
+### 参数
 
 **calendars**
 _[Calendar]_
 要获取事件的日历。默认为所有日历。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供事件数组的 Promise。
@@ -383,7 +383,7 @@ _Promise_
 static between(startDate: Date, endDate: Date, calendars: [Calendar]): Promise<[CalendarEvent]>
 ```
 
-### Parameters
+### 参数
 
 **startDate**
 _Date_
@@ -397,7 +397,7 @@ _Date_
 _[Calendar]_
 要获取事件的日历。默认为所有日历。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供事件数组的 Promise。

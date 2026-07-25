@@ -43,7 +43,7 @@ name: string
 static default(): Promise<ContactsContainer>
 ```
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供默认联系人容器的 Promise。
@@ -58,7 +58,7 @@ _Promise_
 static all(): Promise<[ContactsContainer]>
 ```
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供所有联系人容器的 Promise。
@@ -73,13 +73,13 @@ _Promise_
 static withIdentifier(identifier: string): Promise<ContactsContainer>
 ```
 
-### Parameters
+### 参数
 
 **identifier**
 _string_
 要获取的联系人容器的标识符。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供联系人容器的 Promise。

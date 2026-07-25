@@ -21,13 +21,13 @@ static fromString(string: string): Data
 
 提供的字符串被假定为 UTF8 编码。如果字符串不是 UTF8 编码，该函数将返回 null。
 
-### Parameters
+### 参数
 
 **string**
 _string_
 要从中创建数据的字符串。
 
-### Return value
+### 返回值
 
 _Data_
 字符串的数据表示。
@@ -44,13 +44,13 @@ static fromFile(filePath: string): Data
 
 读取指定文件路径处文件的原始数据。
 
-### Parameters
+### 参数
 
 **filePath**
 _string_
 要从中读取数据的文件路径。
 
-### Return value
+### 返回值
 
 _Data_
 文件的数据表示。
@@ -67,13 +67,13 @@ static fromBase64String(base64String: string): Data
 
 提供的字符串必须是 base64 编码的，否则该函数将返回 null。
 
-### Parameters
+### 参数
 
 **base64String**
 _string_
 要从中创建数据的 base64 编码字符串。
 
-### Return value
+### 返回值
 
 _Data_
 字符串的数据表示。
@@ -88,13 +88,13 @@ _Data_
 static fromJPEG(image: Image): Data
 ```
 
-### Parameters
+### 参数
 
 **image**
 _Image_
 要转换为数据的 JPEG 图像。
 
-### Return value
+### 返回值
 
 _Data_
 图像的数据表示。
@@ -109,13 +109,13 @@ _Data_
 static fromPNG(image: Image): Data
 ```
 
-### Parameters
+### 参数
 
 **image**
 _Image_
 要转换为数据的 PNG 图像。
 
-### Return value
+### 返回值
 
 _Data_
 图像的数据表示。
@@ -130,13 +130,13 @@ _Data_
 static fromBytes(bytes: [number]): Data
 ```
 
-### Parameters
+### 参数
 
 **bytes**
 _[number]_
 要转换为数据的字节数组。
 
-### Return value
+### 返回值
 
 _Data_
 从字节创建的数据。
@@ -153,7 +153,7 @@ toRawString(): string
 
 数据被假定为表示 UTF8 编码的字符串。如果字符串不是 UTF8 编码的字符串，该函数将返回 null。
 
-### Return value
+### 返回值
 
 _string_
 数据转换后的字符串。
@@ -170,7 +170,7 @@ toBase64String(): string
 
 从数据创建 base64 编码的字符串。
 
-### Return value
+### 返回值
 
 _string_
 Base64 编码的字符串。
@@ -185,7 +185,7 @@ Base64 编码的字符串。
 getBytes(): [number]
 ```
 
-### Return value
+### 返回值
 
 _[number]_
 字节数组。

@@ -226,7 +226,7 @@ static current(): Notification
 
 通知包含最初安排通知时设置的所有信息，包括 `userInfo` 属性，该属性可用于包含在运行脚本时可能相关的自定义数据。
 
-### Return value
+### 返回值
 
 _Notification_
 脚本正在其中运行的通知。
@@ -253,7 +253,7 @@ schedule(): Promise
 
 构造新通知后，必须对其进行安排，否则不会发送。如果修改了现有通知，也必须重新安排以使更改生效。
 
-### Return value
+### 返回值
 
 _Promise_
 通知安排完成后变为已完成状态的 Promise。
@@ -270,7 +270,7 @@ remove(): Promise
 
 移除通知的所有未来触发。
 
-### Return value
+### 返回值
 
 _Promise_
 通知移除后变为已完成状态的 Promise。
@@ -285,7 +285,7 @@ _Promise_
 setTriggerDate(date: Date)
 ```
 
-### Parameters
+### 参数
 
 **date**
 _Date_
@@ -303,7 +303,7 @@ setDailyTrigger(hour: number, minute: number, repeats: bool)
 
 设置通知在一天中的特定时间触发。当通知重复时，它将在未来的所有日子里在同一时间发送。如果通知不重复，它将在下一次到达指定时间时发送。
 
-### Parameters
+### 参数
 
 **hour**
 _number_
@@ -329,7 +329,7 @@ setWeeklyTrigger(weekday: number, hour: number, minute: number, repeats: bool)
 
 设置通知在一周中的特定日期和该日期的特定时间触发。当通知重复时，它将在未来的所有日子里在同一时间发送。如果通知不重复，它将在下一次到达指定时间时发送。
 
-### Parameters
+### 参数
 
 **weekday**
 _number_
@@ -359,7 +359,7 @@ addAction(title: string, url: string, destructive: bool)
 
 操作在通知中显示为按钮。当屏幕空间不受限时，系统最多显示 10 个操作。当空间受限时，系统最多显示两个操作。
 
-### Parameters
+### 参数
 
 **title**
 _string_
@@ -385,7 +385,7 @@ static allPending(): Promise<[Notification]>
 
 获取所有已从 Scriptable 安排并等待发送的通知。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时携带所有待处理通知的 Promise。
@@ -402,7 +402,7 @@ static allDelivered(): Promise<[Notification]>
 
 获取所有已从 Scriptable 安排且仍显示在 iOS 通知中心的通知。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时携带所有已发送通知的 Promise。
@@ -421,7 +421,7 @@ static removeAllPending(): Promise
 
 请谨慎使用。这将移除所有脚本中安排的所有通知，且操作不可撤销。
 
-### Return value
+### 返回值
 
 _Promise_
 通知移除后变为已完成状态的 Promise。
@@ -438,7 +438,7 @@ static removeAllDelivered(): Promise
 
 移除所有已从 Scriptable 安排且仍显示在 iOS 通知中心的通知。
 
-### Return value
+### 返回值
 
 _Promise_
 通知移除后变为已完成状态的 Promise。
@@ -455,7 +455,7 @@ static removePending(identifiers: [string]): Promise
 
 移除具有指定标识符的通知。仅当通知是待处理的（即已安排并等待发送）时才会被移除。要移除已发送的通知，请参阅 `Notification.removeDelivered()`。
 
-### Return value
+### 返回值
 
 _Promise_
 通知移除后变为已完成状态的 Promise。
@@ -472,7 +472,7 @@ static removeDelivered(identifiers: [string]): Promise
 
 移除具有指定标识符的通知。仅当通知已发送时才会被移除。要移除待处理的通知，请参阅 `Notification.removePending()`。
 
-### Return value
+### 返回值
 
 _Promise_
 通知移除后变为已完成状态的 Promise。

@@ -155,7 +155,7 @@ addRecurrenceRule(recurrenceRule: RecurrenceRule)
 
 重复规则指定提醒事项应何时重复。有关创建规则的更多信息，请参阅 RecurrenceRule 文档。
 
-### Parameters
+### 参数
 
 **recurrenceRule**
 _RecurrenceRule_
@@ -206,13 +206,13 @@ static scheduled(calendars: [Calendar]): Promise<[Reminder]>
 获取的结果包含今天截止的提醒事项和已逾期的提醒事项。这类似于"提醒事项"应用中"已安排"列表中显示的提醒事项。
 出于性能原因，iOS 将获取结果限制在四年时间跨度内的事件。
 
-### Parameters
+### 参数
 
 **calendars**
 _[Calendar]_
 要获取提醒事项的日历。默认为所有日历。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供提醒事项数组的 Promise。
@@ -229,13 +229,13 @@ static all(calendars: [Calendar]): Promise<[Reminder]>
 
 出于性能原因，iOS 将获取结果限制在四年时间跨度内的事件。
 
-### Parameters
+### 参数
 
 **calendars**
 _[Calendar]_
 要获取提醒事项的日历。默认为所有日历。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供提醒事项数组的 Promise。
@@ -252,13 +252,13 @@ static allCompleted(calendars: [Calendar]): Promise<[Reminder]>
 
 出于性能原因，iOS 将获取结果限制在四年时间跨度内的事件。
 
-### Parameters
+### 参数
 
 **calendars**
 _[Calendar]_
 要获取提醒事项的日历。默认为所有日历。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供提醒事项数组的 Promise。
@@ -275,13 +275,13 @@ static allIncomplete(calendars: [Calendar]): Promise<[Reminder]>
 
 出于性能原因，iOS 将获取结果限制在四年时间跨度内的事件。
 
-### Parameters
+### 参数
 
 **calendars**
 _[Calendar]_
 要获取提醒事项的日历。默认为所有日历。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供提醒事项数组的 Promise。
@@ -296,13 +296,13 @@ _Promise_
 static allDueToday(calendars: [Calendar]): Promise<[Reminder]>
 ```
 
-### Parameters
+### 参数
 
 **calendars**
 _[Calendar]_
 要获取提醒事项的日历。默认为所有日历。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供提醒事项数组的 Promise。
@@ -317,13 +317,13 @@ _Promise_
 static completedDueToday(calendars: [Calendar]): Promise<[Reminder]>
 ```
 
-### Parameters
+### 参数
 
 **calendars**
 _[Calendar]_
 要获取提醒事项的日历。默认为所有日历。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供提醒事项数组的 Promise。
@@ -338,13 +338,13 @@ _Promise_
 static incompleteDueToday(calendars: [Calendar]): Promise<[Reminder]>
 ```
 
-### Parameters
+### 参数
 
 **calendars**
 _[Calendar]_
 要获取提醒事项的日历。默认为所有日历。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供提醒事项数组的 Promise。
@@ -359,13 +359,13 @@ _Promise_
 static allDueTomorrow(calendars: [Calendar]): Promise<[Reminder]>
 ```
 
-### Parameters
+### 参数
 
 **calendars**
 _[Calendar]_
 要获取提醒事项的日历。默认为所有日历。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供提醒事项数组的 Promise。
@@ -380,13 +380,13 @@ _Promise_
 static completedDueTomorrow(calendars: [Calendar]): Promise<[Reminder]>
 ```
 
-### Parameters
+### 参数
 
 **calendars**
 _[Calendar]_
 要获取提醒事项的日历。默认为所有日历。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供提醒事项数组的 Promise。
@@ -401,13 +401,13 @@ _Promise_
 static incompleteDueTomorrow(calendars: [Calendar]): Promise<[Reminder]>
 ```
 
-### Parameters
+### 参数
 
 **calendars**
 _[Calendar]_
 要获取提醒事项的日历。默认为所有日历。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供提醒事项数组的 Promise。
@@ -422,13 +422,13 @@ _Promise_
 static allDueYesterday(calendars: [Calendar]): Promise<[Reminder]>
 ```
 
-### Parameters
+### 参数
 
 **calendars**
 _[Calendar]_
 要获取提醒事项的日历。默认为所有日历。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供提醒事项数组的 Promise。
@@ -443,13 +443,13 @@ _Promise_
 static completedDueYesterday(calendars: [Calendar]): Promise<[Reminder]>
 ```
 
-### Parameters
+### 参数
 
 **calendars**
 _[Calendar]_
 要获取提醒事项的日历。默认为所有日历。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供提醒事项数组的 Promise。
@@ -464,13 +464,13 @@ _Promise_
 static incompleteDueYesterday(calendars: [Calendar]): Promise<[Reminder]>
 ```
 
-### Parameters
+### 参数
 
 **calendars**
 _[Calendar]_
 要获取提醒事项的日历。默认为所有日历。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供提醒事项数组的 Promise。
@@ -485,13 +485,13 @@ _Promise_
 static allDueThisWeek(calendars: [Calendar]): Promise<[Reminder]>
 ```
 
-### Parameters
+### 参数
 
 **calendars**
 _[Calendar]_
 要获取提醒事项的日历。默认为所有日历。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供提醒事项数组的 Promise。
@@ -506,13 +506,13 @@ _Promise_
 static completedDueThisWeek(calendars: [Calendar]): Promise<[Reminder]>
 ```
 
-### Parameters
+### 参数
 
 **calendars**
 _[Calendar]_
 要获取提醒事项的日历。默认为所有日历。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供提醒事项数组的 Promise。
@@ -527,13 +527,13 @@ _Promise_
 static incompleteDueThisWeek(calendars: [Calendar]): Promise<[Reminder]>
 ```
 
-### Parameters
+### 参数
 
 **calendars**
 _[Calendar]_
 要获取提醒事项的日历。默认为所有日历。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供提醒事项数组的 Promise。
@@ -548,13 +548,13 @@ _Promise_
 static allDueNextWeek(calendars: [Calendar]): Promise<[Reminder]>
 ```
 
-### Parameters
+### 参数
 
 **calendars**
 _[Calendar]_
 要获取提醒事项的日历。默认为所有日历。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供提醒事项数组的 Promise。
@@ -569,13 +569,13 @@ _Promise_
 static completedDueNextWeek(calendars: [Calendar]): Promise<[Reminder]>
 ```
 
-### Parameters
+### 参数
 
 **calendars**
 _[Calendar]_
 要获取提醒事项的日历。默认为所有日历。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供提醒事项数组的 Promise。
@@ -590,13 +590,13 @@ _Promise_
 static incompleteDueNextWeek(calendars: [Calendar]): Promise<[Reminder]>
 ```
 
-### Parameters
+### 参数
 
 **calendars**
 _[Calendar]_
 要获取提醒事项的日历。默认为所有日历。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供提醒事项数组的 Promise。
@@ -611,13 +611,13 @@ _Promise_
 static allDueLastWeek(calendars: [Calendar]): Promise<[Reminder]>
 ```
 
-### Parameters
+### 参数
 
 **calendars**
 _[Calendar]_
 要获取提醒事项的日历。默认为所有日历。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供提醒事项数组的 Promise。
@@ -632,13 +632,13 @@ _Promise_
 static completedDueLastWeek(calendars: [Calendar]): Promise<[Reminder]>
 ```
 
-### Parameters
+### 参数
 
 **calendars**
 _[Calendar]_
 要获取提醒事项的日历。默认为所有日历。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供提醒事项数组的 Promise。
@@ -653,13 +653,13 @@ _Promise_
 static incompleteDueLastWeek(calendars: [Calendar]): Promise<[Reminder]>
 ```
 
-### Parameters
+### 参数
 
 **calendars**
 _[Calendar]_
 要获取提醒事项的日历。默认为所有日历。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供提醒事项数组的 Promise。
@@ -676,13 +676,13 @@ static completedToday(calendars: [Calendar]): Promise<[Reminder]>
 
 请注意，这不考虑截止日期。这将返回你今天完成的所有提醒事项。
 
-### Parameters
+### 参数
 
 **calendars**
 _[Calendar]_
 要获取提醒事项的日历。默认为所有日历。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供提醒事项数组的 Promise。
@@ -699,13 +699,13 @@ static completedThisWeek(calendars: [Calendar]): Promise<[Reminder]>
 
 请注意，这不考虑截止日期。这将返回你本周完成的所有提醒事项。
 
-### Parameters
+### 参数
 
 **calendars**
 _[Calendar]_
 要获取提醒事项的日历。默认为所有日历。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供提醒事项数组的 Promise。
@@ -722,13 +722,13 @@ static completedLastWeek(calendars: [Calendar]): Promise<[Reminder]>
 
 请注意，这不考虑截止日期。这将返回你上周完成的所有提醒事项。
 
-### Parameters
+### 参数
 
 **calendars**
 _[Calendar]_
 要获取提醒事项的日历。默认为所有日历。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供提醒事项数组的 Promise。
@@ -745,13 +745,13 @@ static allDueBetween(startDate: Date, endDate: Date, calendars: [Calendar]): Pro
 
 获取在开始日期和结束日期构成的时间间隔内截止的提醒事项。
 
-### Parameters
+### 参数
 
 **calendars**
 _[Calendar]_
 要获取提醒事项的日历。默认为所有日历。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供提醒事项数组的 Promise。
@@ -768,13 +768,13 @@ static completedDueBetween(startDate: Date, endDate: Date, calendars: [Calendar]
 
 获取在开始日期和结束日期构成的时间间隔内截止且已完成的提醒事项。
 
-### Parameters
+### 参数
 
 **calendars**
 _[Calendar]_
 要获取提醒事项的日历。默认为所有日历。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供提醒事项数组的 Promise。
@@ -791,13 +791,13 @@ static incompleteDueBetween(startDate: Date, endDate: Date, calendars: [Calendar
 
 获取在开始日期和结束日期构成的时间间隔内截止且未完成的提醒事项。
 
-### Parameters
+### 参数
 
 **calendars**
 _[Calendar]_
 要获取提醒事项的日历。默认为所有日历。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供提醒事项数组的 Promise。
@@ -814,13 +814,13 @@ static completedBetween(startDate: Date, endDate: Date, calendars: [Calendar]): 
 
 获取在开始日期和结束日期构成的时间间隔内完成的提醒事项。
 
-### Parameters
+### 参数
 
 **calendars**
 _[Calendar]_
 要获取提醒事项的日历。默认为所有日历。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供提醒事项数组的 Promise。

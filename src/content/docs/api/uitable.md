@@ -45,7 +45,7 @@ addRow(row: UITableRow)
 
 向表格中添加一行。行在表格视图中垂直显示，即从上到下。行按添加顺序渲染。
 
-### Parameters
+### 参数
 
 **row**
 _UITableRow_
@@ -63,7 +63,7 @@ removeRow(row: UITableRow)
 
 从表格中移除一行。
 
-### Parameters
+### 参数
 
 **row**
 _UITableRow_
@@ -103,13 +103,13 @@ reload()
 present(fullscreen: bool): Promise
 ```
 
-### Parameters
+### 参数
 
 **fullscreen**
 _bool_
 可选。设置为 true 以全屏呈现表格。仅在应用内使用时有效。默认为 false。
 
-### Return value
+### 返回值
 
 _Promise_
 表格关闭后变为已完成状态的 Promise。

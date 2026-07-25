@@ -21,7 +21,7 @@ static present(item: any, fullscreen: bool): Promise
 
 选择最适合该项目的呈现方式，并在可能的情况下执行呈现。
 
-### Parameters
+### 参数
 
 **item**
 _any_
@@ -31,7 +31,7 @@ _any_
 _bool_
 可选。设置为 true 以全屏呈现项目。仅在应用内使用时有效。默认为 false。
 
-### Return value
+### 返回值
 
 _Promise_
 快速查看关闭后变为已完成状态的 Promise。

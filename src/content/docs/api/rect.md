@@ -149,7 +149,7 @@ new Rect(x: number, y: number, width: number, height: number)
 
 构造一个放置在二维坐标系中的新矩形。
 
-### Parameters
+### 参数
 
 **x**
 _number_

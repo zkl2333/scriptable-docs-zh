@@ -146,7 +146,7 @@ new Request(url: string)
 
 构造一个将发送到提供的 URL 的新请求。请求在调用适当的加载方法（例如 loadImage 用于下载并将响应解释为图像）之前不会被发送。
 
-### Parameters
+### 参数
 
 **url**
 _string_
@@ -164,7 +164,7 @@ load(): Promise<Data>
 
 调用以将配置的请求发送到指定的 URL。当返回的 Promise 完成时，提供原始响应。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供数据形式的响应的 Promise。
@@ -181,7 +181,7 @@ loadString(): Promise<string>
 
 调用以将配置的请求发送到指定的 URL。响应将被解析为字符串，并在返回的 Promise 完成时提供。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供字符串形式的响应的 Promise。
@@ -198,7 +198,7 @@ loadJSON(): Promise<any>
 
 调用以将配置的请求发送到指定的 URL。响应预期为有效的 JSON 字符串，并将被解析为对象。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供对象形式的响应的 Promise。
@@ -215,7 +215,7 @@ loadImage(): Promise<Image>
 
 调用以将配置的请求发送到指定的 URL。响应预期为图像。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时提供图像形式的响应的 Promise。
@@ -234,7 +234,7 @@ addParameterToMultipart(name: string, value: string)
 
 调用此函数将使请求变为 multipart 请求。发送请求时，内容类型将自动设置为 "multipart/form-data"。
 
-### Parameters
+### 参数
 
 **name**
 _string_
@@ -258,7 +258,7 @@ addFileDataToMultipart(data: Data, mimeType: string, name: string, filename: str
 
 调用此函数将使请求变为 multipart 请求。发送请求时，内容类型将自动设置为 "multipart/form-data"。
 
-### Parameters
+### 参数
 
 **data**
 _Data_
@@ -290,7 +290,7 @@ addFileToMultipart(filePath: string, name: string, filename: string)
 
 调用此函数将使请求变为 multipart 请求。发送请求时，内容类型将自动设置为 "multipart/form-data"。
 
-### Parameters
+### 参数
 
 **filePath**
 _string_
@@ -318,7 +318,7 @@ addImageToMultipart(image: Image, name: string, filename: string)
 
 调用此函数将使请求变为 multipart 请求。发送请求时，内容类型将自动设置为 "multipart/form-data"。
 
-### Parameters
+### 参数
 
 **image**
 _Image_

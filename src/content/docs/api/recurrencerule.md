@@ -21,13 +21,13 @@ static daily(interval: number): RecurrenceRule
 
 间隔值应大于 0，指定模式重复的频率。例如，间隔为 1 表示规则应每天重复，间隔为 3 表示规则应每三天重复。
 
-### Parameters
+### 参数
 
 **interval**
 _number_
 规则重复的间隔。
 
-### Return value
+### 返回值
 
 _RecurrenceRule_
 构造的重复规则。
@@ -44,7 +44,7 @@ static dailyEndDate(interval: number, endDate: Date): RecurrenceRule
 
 间隔值应大于 0，指定模式重复的频率。例如，间隔为 1 表示规则应每天重复，间隔为 3 表示规则应每三天重复。
 
-### Parameters
+### 参数
 
 **interval**
 _number_
@@ -54,7 +54,7 @@ _number_
 _Date_
 重复规则应结束的日期。
 
-### Return value
+### 返回值
 
 _RecurrenceRule_
 构造的重复规则。
@@ -71,7 +71,7 @@ static dailyOccurrenceCount(interval: number, occurrenceCount: number): Recurren
 
 间隔值应大于 0，指定模式重复的频率。例如，间隔为 1 表示规则应每天重复，间隔为 3 表示规则应每三天重复。
 
-### Parameters
+### 参数
 
 **interval**
 _number_
@@ -81,7 +81,7 @@ _number_
 _number_
 规则结束前应重复的次数。
 
-### Return value
+### 返回值
 
 _RecurrenceRule_
 构造的重复规则。
@@ -98,13 +98,13 @@ static weekly(interval: number): RecurrenceRule
 
 间隔值应大于 0，指定模式重复的频率。例如，间隔为 1 表示规则应每周重复，间隔为 3 表示规则应每三周重复。
 
-### Parameters
+### 参数
 
 **interval**
 _number_
 规则重复的间隔。
 
-### Return value
+### 返回值
 
 _RecurrenceRule_
 构造的重复规则。
@@ -121,7 +121,7 @@ static weeklyEndDate(interval: number, endDate: Date): RecurrenceRule
 
 间隔值应大于 0，指定模式重复的频率。例如，间隔为 1 表示规则应每周重复，间隔为 3 表示规则应每三周重复。
 
-### Parameters
+### 参数
 
 **interval**
 _number_
@@ -131,7 +131,7 @@ _number_
 _Date_
 重复规则应结束的日期。
 
-### Return value
+### 返回值
 
 _RecurrenceRule_
 构造的重复规则。
@@ -148,7 +148,7 @@ static weeklyOccurrenceCount(interval: number, occurrenceCount: number): Recurre
 
 间隔值应大于 0，指定模式重复的频率。例如，间隔为 1 表示规则应每周重复，间隔为 3 表示规则应每三周重复。
 
-### Parameters
+### 参数
 
 **interval**
 _number_
@@ -158,7 +158,7 @@ _number_
 _number_
 规则结束前应重复的次数。
 
-### Return value
+### 返回值
 
 _RecurrenceRule_
 构造的重复规则。
@@ -175,13 +175,13 @@ static monthly(interval: number): RecurrenceRule
 
 间隔值应大于 0，指定模式重复的频率。例如，间隔为 1 表示规则应每月重复，间隔为 3 表示规则应每三个月重复。
 
-### Parameters
+### 参数
 
 **interval**
 _number_
 规则重复的间隔。
 
-### Return value
+### 返回值
 
 _RecurrenceRule_
 构造的重复规则。
@@ -198,7 +198,7 @@ static monthlyEndDate(interval: number, endDate: Date): RecurrenceRule
 
 间隔值应大于 0，指定模式重复的频率。例如，间隔为 1 表示规则应每月重复，间隔为 3 表示规则应每三个月重复。
 
-### Parameters
+### 参数
 
 **interval**
 _number_
@@ -208,7 +208,7 @@ _number_
 _Date_
 重复规则应结束的日期。
 
-### Return value
+### 返回值
 
 _RecurrenceRule_
 构造的重复规则。
@@ -225,7 +225,7 @@ static monthlyOccurrenceCount(interval: number, occurrenceCount: number): Recurr
 
 间隔值应大于 0，指定模式重复的频率。例如，间隔为 1 表示规则应每月重复，间隔为 3 表示规则应每三个月重复。
 
-### Parameters
+### 参数
 
 **interval**
 _number_
@@ -235,7 +235,7 @@ _number_
 _number_
 规则结束前应重复的次数。
 
-### Return value
+### 返回值
 
 _RecurrenceRule_
 构造的重复规则。
@@ -252,13 +252,13 @@ static yearly(interval: number): RecurrenceRule
 
 间隔值应大于 0，指定模式重复的频率。例如，间隔为 1 表示规则应每年重复，间隔为 3 表示规则应每三年重复。
 
-### Parameters
+### 参数
 
 **interval**
 _number_
 规则重复的间隔。
 
-### Return value
+### 返回值
 
 _RecurrenceRule_
 构造的重复规则。
@@ -275,7 +275,7 @@ static yearlyEndDate(interval: number, endDate: Date): RecurrenceRule
 
 间隔值应大于 0，指定模式重复的频率。例如，间隔为 1 表示规则应每年重复，间隔为 3 表示规则应每三年重复。
 
-### Parameters
+### 参数
 
 **interval**
 _number_
@@ -285,7 +285,7 @@ _number_
 _Date_
 重复规则应结束的日期。
 
-### Return value
+### 返回值
 
 _RecurrenceRule_
 构造的重复规则。
@@ -302,7 +302,7 @@ static yearlyOccurrenceCount(interval: number, occurrenceCount: number): Recurre
 
 间隔值应大于 0，指定模式重复的频率。例如，间隔为 1 表示规则应每年重复，间隔为 3 表示规则应每三年重复。
 
-### Parameters
+### 参数
 
 **interval**
 _number_
@@ -312,7 +312,7 @@ _number_
 _number_
 规则结束前应重复的次数。
 
-### Return value
+### 返回值
 
 _RecurrenceRule_
 构造的重复规则。
@@ -331,7 +331,7 @@ static complexWeekly(interval: number, daysOfTheWeek: [number], setPositions: [n
 
 setPositions 用于筛选包含在规则频率中的重复次数。例如，如果每年重复规则的 daysOfTheWeek 值指定为周一至周五，且 setPositions 包含 2 和 -1，则该规则仅在每年的第二个工作日和最后一个工作日发生。
 
-### Parameters
+### 参数
 
 **interval**
 _number_
@@ -345,7 +345,7 @@ _[number]_
 _[number]_
 筛选包含在规则频率中的重复次数。
 
-### Return value
+### 返回值
 
 _RecurrenceRule_
 构造的重复规则。
@@ -364,7 +364,7 @@ static complexWeeklyEndDate(interval: number, daysOfTheWeek: [number], setPositi
 
 setPositions 用于筛选包含在规则频率中的重复次数。例如，如果每年重复规则的 daysOfTheWeek 值指定为周一至周五，且 setPositions 包含 2 和 -1，则该规则仅在每年的第二个工作日和最后一个工作日发生。
 
-### Parameters
+### 参数
 
 **interval**
 _number_
@@ -382,7 +382,7 @@ _[number]_
 _Date_
 重复规则应结束的日期。
 
-### Return value
+### 返回值
 
 _RecurrenceRule_
 构造的重复规则。
@@ -401,7 +401,7 @@ static complexWeeklyOccurrenceCount(interval: number, daysOfTheWeek: [number], s
 
 setPositions 用于筛选包含在规则频率中的重复次数。例如，如果每年重复规则的 daysOfTheWeek 值指定为周一至周五，且 setPositions 包含 2 和 -1，则该规则仅在每年的第二个工作日和最后一个工作日发生。
 
-### Parameters
+### 参数
 
 **interval**
 _number_
@@ -419,7 +419,7 @@ _[number]_
 _number_
 规则结束前应重复的次数。
 
-### Return value
+### 返回值
 
 _RecurrenceRule_
 构造的重复规则。
@@ -438,7 +438,7 @@ static complexMonthly(interval: number, daysOfTheWeek: [number], daysOfTheMonth:
 
 setPositions 用于筛选包含在规则频率中的重复次数。例如，如果每年重复规则的 daysOfTheWeek 值指定为周一至周五，且 setPositions 包含 2 和 -1，则该规则仅在每年的第二个工作日和最后一个工作日发生。
 
-### Parameters
+### 参数
 
 **interval**
 _number_
@@ -456,7 +456,7 @@ _[number]_
 _[number]_
 筛选包含在规则频率中的重复次数。
 
-### Return value
+### 返回值
 
 _RecurrenceRule_
 构造的重复规则。
@@ -475,7 +475,7 @@ static complexMonthlyEndDate(interval: number, daysOfTheWeek: [number], daysOfTh
 
 setPositions 用于筛选包含在规则频率中的重复次数。例如，如果每年重复规则的 daysOfTheWeek 值指定为周一至周五，且 setPositions 包含 2 和 -1，则该规则仅在每年的第二个工作日和最后一个工作日发生。
 
-### Parameters
+### 参数
 
 **interval**
 _number_
@@ -497,7 +497,7 @@ _[number]_
 _Date_
 重复规则应结束的日期。
 
-### Return value
+### 返回值
 
 _RecurrenceRule_
 构造的重复规则。
@@ -516,7 +516,7 @@ static complexMonthlyOccurrenceCount(interval: number, daysOfTheWeek: [number], 
 
 setPositions 用于筛选包含在规则频率中的重复次数。例如，如果每年重复规则的 daysOfTheWeek 值指定为周一至周五，且 setPositions 包含 2 和 -1，则该规则仅在每年的第二个工作日和最后一个工作日发生。
 
-### Parameters
+### 参数
 
 **interval**
 _number_
@@ -538,7 +538,7 @@ _[number]_
 _number_
 规则结束前应重复的次数。
 
-### Return value
+### 返回值
 
 _RecurrenceRule_
 构造的重复规则。
@@ -557,7 +557,7 @@ static complexYearly(interval: number, daysOfTheWeek: [number], monthsOfTheYear:
 
 setPositions 用于筛选包含在规则频率中的重复次数。例如，如果每年重复规则的 daysOfTheWeek 值指定为周一至周五，且 setPositions 包含 2 和 -1，则该规则仅在每年的第二个工作日和最后一个工作日发生。
 
-### Parameters
+### 参数
 
 **interval**
 _number_
@@ -583,7 +583,7 @@ _[number]_
 _[number]_
 筛选包含在规则频率中的重复次数。
 
-### Return value
+### 返回值
 
 _RecurrenceRule_
 构造的重复规则。
@@ -602,7 +602,7 @@ static complexYearlyEndDate(interval: number, daysOfTheWeek: [number], monthsOfT
 
 setPositions 用于筛选包含在规则频率中的重复次数。例如，如果每年重复规则的 daysOfTheWeek 值指定为周一至周五，且 setPositions 包含 2 和 -1，则该规则仅在每年的第二个工作日和最后一个工作日发生。
 
-### Parameters
+### 参数
 
 **interval**
 _number_
@@ -632,7 +632,7 @@ _[number]_
 _Date_
 重复规则应结束的日期。
 
-### Return value
+### 返回值
 
 _RecurrenceRule_
 构造的重复规则。
@@ -651,7 +651,7 @@ static complexYearlyOccurrenceCount(interval: number, daysOfTheWeek: [number], m
 
 setPositions 用于筛选包含在规则频率中的重复次数。例如，如果每年重复规则的 daysOfTheWeek 值指定为周一至周五，且 setPositions 包含 2 和 -1，则该规则仅在每年的第二个工作日和最后一个工作日发生。
 
-### Parameters
+### 参数
 
 **interval**
 _number_
@@ -681,7 +681,7 @@ _[number]_
 _number_
 规则结束前应重复的次数。
 
-### Return value
+### 返回值
 
 _RecurrenceRule_
 构造的重复规则。

@@ -57,7 +57,7 @@ send(): Promise
 
 呈现一个可以从中发送消息的屏幕。在你从呈现的屏幕确认之前，消息不会被发送。
 
-### Return value
+### 返回值
 
 _Promise_
 消息已发送后完成的 Promise。
@@ -72,7 +72,7 @@ _Promise_
 addImageAttachment(image: Image)
 ```
 
-### Parameters
+### 参数
 
 **image**
 _Image_
@@ -88,7 +88,7 @@ _Image_
 addFileAttachment(filePath: string)
 ```
 
-### Parameters
+### 参数
 
 **filePath**
 _string_
@@ -106,7 +106,7 @@ addDataAttachment(data: Data, uti: string, filename: string)
 
 向消息添加数据附件时，你需要负责提供有效的统一类型标识符（UTI）和文件名。建议尽可能使用 `addImageAttachment` 和 `addFileAttachment`。
 
-### Parameters
+### 参数
 
 **data**
 _Data_

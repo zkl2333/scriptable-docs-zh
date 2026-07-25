@@ -49,7 +49,7 @@ static setShortcutOutput(value: any)
 
 你也可以使用 JavaScript 的 `return` 关键字向快捷指令输出值。
 
-### Parameters
+### 参数
 
 **value**
 _any_
@@ -65,7 +65,7 @@ _any_
 static setWidget(widget: any)
 ```
 
-### Parameters
+### 参数
 
 **widget**
 _any_

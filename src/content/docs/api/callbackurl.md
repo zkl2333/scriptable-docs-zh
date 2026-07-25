@@ -21,7 +21,7 @@ new CallbackURL(baseURL: string)
 
 构造一个对象，用于打开 x-callback-url 请求并等待目标应用的响应。
 
-### Parameters
+### 参数
 
 **baseURL**
 _string_
@@ -39,7 +39,7 @@ addParameter(name: string, value: string)
 
 将键/值对作为查询参数追加到基础 URL。名称和值会自动编码。不要添加 x-callback-url 参数（即 x-source、x-success、x-error 和 x-cancel），因为 Scriptable 会添加这些参数。
 
-### Parameters
+### 参数
 
 **name**
 _string_
@@ -61,7 +61,7 @@ open(): Promise<{string: string}>
 
 打开目标应用并等待目标应用执行操作。返回的 Promise 包含目标应用调用回调时提供的查询参数。如果目标应用中的操作失败或操作被取消，Promise 将被拒绝。如果由于目标应用未调用回调而导致操作超时，Promise 也会被拒绝。
 
-### Return value
+### 返回值
 
 _Promise_
 目标应用调用回调时提供的查询参数。
@@ -78,7 +78,7 @@ getURL(): string
 
 使用指定的基础 URL 和查询参数创建回调 URL。
 
-### Return value
+### 返回值
 
 _string_
 配置好的回调 URL。

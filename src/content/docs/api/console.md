@@ -23,7 +23,7 @@ static log(message: any)
 
 你也可以使用全局函数 `log(message)`，它是 `console.log` 的简写。
 
-### Parameters
+### 参数
 
 **message**
 _any_
@@ -43,7 +43,7 @@ static warn(message: any)
 
 你也可以使用全局函数 `logWarning(message)`，它是 `console.warn` 的简写。
 
-### Parameters
+### 参数
 
 **message**
 _any_
@@ -63,7 +63,7 @@ static error(message: any)
 
 你也可以使用全局函数 `logError(message)`，它是 `console.error` 的简写。
 
-### Parameters
+### 参数
 
 **message**
 _any_
@@ -85,7 +85,7 @@ static logError(message: any)
 
 你也可以使用全局函数 `logError(message)`，它是 `console.error` 的简写。
 
-### Parameters
+### 参数
 
 **message**
 _any_

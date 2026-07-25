@@ -101,7 +101,7 @@ pickTime(): Promise<Date>
 
 返回的日期将是当前日期，小时和分钟设置为所选值。使用 `initialDate` 属性设置初始选择的日期。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时携带所选时间的 Promise。
@@ -118,7 +118,7 @@ pickDate(): Promise<Date>
 
 使用此方法选择日期。日期选择器将显示日、月和年。使用 `initialDate` 属性设置初始选择的日期。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时携带所选日期的 Promise。
@@ -135,7 +135,7 @@ pickDateAndTime(): Promise<Date>
 
 使用此方法选择日期和时间。日期选择器将显示日、月、年、小时、分钟，并根据设备的语言环境显示 AM/PM 标识。使用 `initialDate` 属性设置初始选择的日期。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时携带所选日期和时间的 Promise。
@@ -152,7 +152,7 @@ pickCountdownDuration(): Promise<number>
 
 使用此方法选择倒计时的持续时间，例如计时器。日期选择器将显示小时和分钟。使用 `countdownDuration` 属性设置初始选择的持续时间。
 
-### Return value
+### 返回值
 
 _Promise_
 完成时携带所选持续时间的 Promise。

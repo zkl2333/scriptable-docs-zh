@@ -21,7 +21,7 @@ new Font(name: string, size: number)
 
 有关 iOS 和 iPadOS 中可用字体的列表，请参阅 [iosfonts.com](http://iosfonts.com/)。
 
-### Parameters
+### 参数
 
 **name**
 _string_
@@ -41,7 +41,7 @@ _number_
 static largeTitle(): Font
 ```
 
-### Return value
+### 返回值
 
 _Font_
 首选字体。
@@ -56,7 +56,7 @@ _Font_
 static title1(): Font
 ```
 
-### Return value
+### 返回值
 
 _Font_
 首选字体。
@@ -71,7 +71,7 @@ _Font_
 static title2(): Font
 ```
 
-### Return value
+### 返回值
 
 _Font_
 首选字体。
@@ -86,7 +86,7 @@ _Font_
 static title3(): Font
 ```
 
-### Return value
+### 返回值
 
 _Font_
 首选字体。
@@ -101,7 +101,7 @@ _Font_
 static headline(): Font
 ```
 
-### Return value
+### 返回值
 
 _Font_
 首选字体。
@@ -116,7 +116,7 @@ _Font_
 static subheadline(): Font
 ```
 
-### Return value
+### 返回值
 
 _Font_
 首选字体。
@@ -131,7 +131,7 @@ _Font_
 static body(): Font
 ```
 
-### Return value
+### 返回值
 
 _Font_
 首选字体。
@@ -146,7 +146,7 @@ _Font_
 static callout(): Font
 ```
 
-### Return value
+### 返回值
 
 _Font_
 首选字体。
@@ -161,7 +161,7 @@ _Font_
 static footnote(): Font
 ```
 
-### Return value
+### 返回值
 
 _Font_
 首选字体。
@@ -176,7 +176,7 @@ _Font_
 static caption1(): Font
 ```
 
-### Return value
+### 返回值
 
 _Font_
 首选字体。
@@ -191,7 +191,7 @@ _Font_
 static caption2(): Font
 ```
 
-### Return value
+### 返回值
 
 _Font_
 首选字体。
@@ -206,13 +206,13 @@ _Font_
 static systemFont(size: number): Font
 ```
 
-### Parameters
+### 参数
 
 **size**
 _number_
 文本大小。
 
-### Return value
+### 返回值
 
 _Font_
 字体。
@@ -227,13 +227,13 @@ _Font_
 static ultraLightSystemFont(size: number): Font
 ```
 
-### Parameters
+### 参数
 
 **size**
 _number_
 文本大小。
 
-### Return value
+### 返回值
 
 _Font_
 字体。
@@ -248,13 +248,13 @@ _Font_
 static thinSystemFont(size: number): Font
 ```
 
-### Parameters
+### 参数
 
 **size**
 _number_
 文本大小。
 
-### Return value
+### 返回值
 
 _Font_
 字体。
@@ -269,13 +269,13 @@ _Font_
 static lightSystemFont(size: number): Font
 ```
 
-### Parameters
+### 参数
 
 **size**
 _number_
 文本大小。
 
-### Return value
+### 返回值
 
 _Font_
 字体。
@@ -290,13 +290,13 @@ _Font_
 static regularSystemFont(size: number): Font
 ```
 
-### Parameters
+### 参数
 
 **size**
 _number_
 文本大小。
 
-### Return value
+### 返回值
 
 _Font_
 字体。
@@ -311,13 +311,13 @@ _Font_
 static mediumSystemFont(size: number): Font
 ```
 
-### Parameters
+### 参数
 
 **size**
 _number_
 文本大小。
 
-### Return value
+### 返回值
 
 _Font_
 字体。
@@ -332,13 +332,13 @@ _Font_
 static semiboldSystemFont(size: number): Font
 ```
 
-### Parameters
+### 参数
 
 **size**
 _number_
 文本大小。
 
-### Return value
+### 返回值
 
 _Font_
 字体。
@@ -353,13 +353,13 @@ _Font_
 static boldSystemFont(size: number): Font
 ```
 
-### Parameters
+### 参数
 
 **size**
 _number_
 文本大小。
 
-### Return value
+### 返回值
 
 _Font_
 字体。
@@ -374,13 +374,13 @@ _Font_
 static heavySystemFont(size: number): Font
 ```
 
-### Parameters
+### 参数
 
 **size**
 _number_
 文本大小。
 
-### Return value
+### 返回值
 
 _Font_
 字体。
@@ -395,13 +395,13 @@ _Font_
 static blackSystemFont(size: number): Font
 ```
 
-### Parameters
+### 参数
 
 **size**
 _number_
 文本大小。
 
-### Return value
+### 返回值
 
 _Font_
 字体。
@@ -416,13 +416,13 @@ _Font_
 static italicSystemFont(size: number): Font
 ```
 
-### Parameters
+### 参数
 
 **size**
 _number_
 文本大小。
 
-### Return value
+### 返回值
 
 _Font_
 字体。
@@ -437,13 +437,13 @@ _Font_
 static ultraLightMonospacedSystemFont(size: number): Font
 ```
 
-### Parameters
+### 参数
 
 **size**
 _number_
 文本大小。
 
-### Return value
+### 返回值
 
 _Font_
 字体。
@@ -458,13 +458,13 @@ _Font_
 static thinMonospacedSystemFont(size: number): Font
 ```
 
-### Parameters
+### 参数
 
 **size**
 _number_
 文本大小。
 
-### Return value
+### 返回值
 
 _Font_
 字体。
@@ -479,13 +479,13 @@ _Font_
 static lightMonospacedSystemFont(size: number): Font
 ```
 
-### Parameters
+### 参数
 
 **size**
 _number_
 文本大小。
 
-### Return value
+### 返回值
 
 _Font_
 字体。
@@ -500,13 +500,13 @@ _Font_
 static regularMonospacedSystemFont(size: number): Font
 ```
 
-### Parameters
+### 参数
 
 **size**
 _number_
 文本大小。
 
-### Return value
+### 返回值
 
 _Font_
 字体。
@@ -521,13 +521,13 @@ _Font_
 static mediumMonospacedSystemFont(size: number): Font
 ```
 
-### Parameters
+### 参数
 
 **size**
 _number_
 文本大小。
 
-### Return value
+### 返回值
 
 _Font_
 字体。
@@ -542,13 +542,13 @@ _Font_
 static semiboldMonospacedSystemFont(size: number): Font
 ```
 
-### Parameters
+### 参数
 
 **size**
 _number_
 文本大小。
 
-### Return value
+### 返回值
 
 _Font_
 字体。
@@ -563,13 +563,13 @@ _Font_
 static boldMonospacedSystemFont(size: number): Font
 ```
 
-### Parameters
+### 参数
 
 **size**
 _number_
 文本大小。
 
-### Return value
+### 返回值
 
 _Font_
 字体。
@@ -584,13 +584,13 @@ _Font_
 static heavyMonospacedSystemFont(size: number): Font
 ```
 
-### Parameters
+### 参数
 
 **size**
 _number_
 文本大小。
 
-### Return value
+### 返回值
 
 _Font_
 字体。
@@ -605,13 +605,13 @@ _Font_
 static blackMonospacedSystemFont(size: number): Font
 ```
 
-### Parameters
+### 参数
 
 **size**
 _number_
 文本大小。
 
-### Return value
+### 返回值
 
 _Font_
 字体。
@@ -626,13 +626,13 @@ _Font_
 static ultraLightRoundedSystemFont(size: number): Font
 ```
 
-### Parameters
+### 参数
 
 **size**
 _number_
 文本大小。
 
-### Return value
+### 返回值
 
 _Font_
 字体。
@@ -647,13 +647,13 @@ _Font_
 static thinRoundedSystemFont(size: number): Font
 ```
 
-### Parameters
+### 参数
 
 **size**
 _number_
 文本大小。
 
-### Return value
+### 返回值
 
 _Font_
 字体。
@@ -668,13 +668,13 @@ _Font_
 static lightRoundedSystemFont(size: number): Font
 ```
 
-### Parameters
+### 参数
 
 **size**
 _number_
 文本大小。
 
-### Return value
+### 返回值
 
 _Font_
 字体。
@@ -689,13 +689,13 @@ _Font_
 static regularRoundedSystemFont(size: number): Font
 ```
 
-### Parameters
+### 参数
 
 **size**
 _number_
 文本大小。
 
-### Return value
+### 返回值
 
 _Font_
 字体。
@@ -710,13 +710,13 @@ _Font_
 static mediumRoundedSystemFont(size: number): Font
 ```
 
-### Parameters
+### 参数
 
 **size**
 _number_
 文本大小。
 
-### Return value
+### 返回值
 
 _Font_
 字体。
@@ -731,13 +731,13 @@ _Font_
 static semiboldRoundedSystemFont(size: number): Font
 ```
 
-### Parameters
+### 参数
 
 **size**
 _number_
 文本大小。
 
-### Return value
+### 返回值
 
 _Font_
 字体。
@@ -752,13 +752,13 @@ _Font_
 static boldRoundedSystemFont(size: number): Font
 ```
 
-### Parameters
+### 参数
 
 **size**
 _number_
 文本大小。
 
-### Return value
+### 返回值
 
 _Font_
 字体。
@@ -773,13 +773,13 @@ _Font_
 static heavyRoundedSystemFont(size: number): Font
 ```
 
-### Parameters
+### 参数
 
 **size**
 _number_
 文本大小。
 
-### Return value
+### 返回值
 
 _Font_
 字体。
@@ -794,13 +794,13 @@ _Font_
 static blackRoundedSystemFont(size: number): Font
 ```
 
-### Parameters
+### 参数
 
 **size**
 _number_
 文本大小。
 
-### Return value
+### 返回值
 
 _Font_
 字体。
