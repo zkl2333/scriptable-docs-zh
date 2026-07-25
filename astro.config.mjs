@@ -23,6 +23,10 @@ export default defineConfig({
       title: 'Scriptable 中文文档',
       description: 'Scriptable API 的中文翻译、结构优化与可验证快照',
       favicon: '/mark-light.svg',
+      logo: {
+        light: './src/assets/mark-light.svg',
+        dark: './src/assets/mark-dark.svg',
+      },
       defaultLocale: 'root',
       locales: {
         root: {
@@ -39,6 +43,7 @@ export default defineConfig({
       customCss: ['./src/styles/custom.css'],
       components: {
         Head: './src/components/Head.astro',
+        Header: './src/components/Header.astro',
       },
       sidebar: [
         {

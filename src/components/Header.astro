@@ -1,0 +1,109 @@
+---
+import LanguageSelect from 'virtual:starlight/components/LanguageSelect';
+import Search from 'virtual:starlight/components/Search';
+import SiteTitle from 'virtual:starlight/components/SiteTitle';
+import ThemeSelect from 'virtual:starlight/components/ThemeSelect';
+import config from 'virtual:starlight/user-config';
+
+/**
+ * 与落地页同款的顶栏：左侧 logo + 站名，中间搜索，右侧快捷导航 + 主题/语言切换。
+ * 沿用 Starlight 的搜索、主题和语言组件，仅重组布局与样式。
+ */
+const shouldRenderSearch =
+  config.pagefind || config.components.Search !== '@astrojs/starlight/components/Search.astro';
+
+const base = import.meta.env.BASE_URL;
+const path = Astro.url.pathname;
+// 站点仅 root(中文) + en 两个语言版本，按 URL 前缀判断更可靠
+const isZh = !path.startsWith(`${base}en/`);
+const localePrefix = isZh ? '' : 'en/';
+const links = [
+  { href: `${base}${localePrefix}api/`, label: isZh ? 'API 参考' : 'API reference', match: 'api' },
+  { href: `${base}${localePrefix}guide/workflow/`, label: isZh ? '项目指南' : 'Project guide', match: 'guide' },
+];
+const isActive = (match) => path.includes(`/${match}/`);
+---
+
+<div class="header sl-flex">
+  <div class="title-wrapper sl-flex">
+    <SiteTitle />
+  </div>
+  <div class="sl-flex print:hidden search-wrapper">
+    {shouldRenderSearch && <Search />}
+  </div>
+  <div class="sl-hidden md:sl-flex print:hidden right-group">
+    <nav class="sl-flex nav-links" aria-label={isZh ? '快捷导航' : 'Quick links'}>
+      {
+        links.map((link) => (
+          <a href={link.href} aria-current={isActive(link.match) ? 'page' : undefined}>
+            {link.label}
+          </a>
+        ))
+      }
+    </nav>
+    <ThemeSelect />
+    <LanguageSelect />
+  </div>
+</div>
+
+<style>
+  @layer starlight.core {
+    .header {
+      display: flex;
+      gap: var(--sl-nav-gap);
+      align-items: center;
+      justify-content: space-between;
+      height: 100%;
+    }
+
+    .title-wrapper {
+      min-width: 0;
+      padding: 0.25rem;
+      margin: -0.25rem;
+      overflow: clip;
+    }
+
+    .search-wrapper {
+      flex: 1;
+      justify-content: flex-end;
+    }
+
+    .right-group,
+    .nav-links {
+      gap: 1.1rem;
+      align-items: center;
+    }
+
+    .nav-links a {
+      color: var(--sl-color-gray-2);
+      font-size: 0.92rem;
+      font-weight: 560;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: color 150ms ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--sl-color-accent);
+    }
+
+    .nav-links a[aria-current='page'] {
+      color: var(--sl-color-accent);
+      font-weight: 650;
+    }
+
+    .nav-links::after {
+      width: 1px;
+      height: 1.4rem;
+      background: var(--sl-color-gray-5);
+      content: '';
+    }
+
+    @media (min-width: 50rem) {
+      .search-wrapper {
+        max-width: 22rem;
+        margin-inline: auto;
+      }
+    }
+  }
+</style>
