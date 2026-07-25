@@ -24,4 +24,6 @@ npm run check
 npm run docs:build
 ```
 
+`npm run check` 会先执行 `verify:lock`（即 `npm ci --dry-run`）校验 lock 完整性。`package.json` 中的 `optionalDependencies`（@emnapi/core、@emnapi/runtime）是为绕过 npm 在 Windows 上漏写 wasm32 可选包依赖条目的 bug（npm/cli#4828）而显式声明的，不要删除。
+
 中文文档新增或更新后，执行 `npm run verify:strict` 检查签名、翻译覆盖率与上游更新状态。
